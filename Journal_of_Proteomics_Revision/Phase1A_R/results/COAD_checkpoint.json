@@ -1,0 +1,15 @@
+{
+  "fingerprint": "20a2110363d95066217f18f2a27f3b899e7353601884410f5e01d7342cec4d55",
+  "payload_hashes": {
+    "results/COAD_genes.tsv.gz": "eb44ea09a16d6f80d341b9feb6feed2e75fa129f3bd80bdd7b9a3fc0ca8ffd07",
+    "results/COAD_estimates.tsv.gz": "63562e946669801a5d11a9b23cd1eec34f9cbe1e72e65dd81c3e3c6780ad9a6e",
+    "results/COAD_diagnostics.tsv.gz": "c1cb125d51e995be9e17f6e71a2b1b50a65b25219f7f9eaa8ffc6a0f188c3a7a",
+    "results/COAD_excluded_audit.tsv.gz": "7b9bd3f348510efe8ebc2f6b37179940dbb4dea63c2a0b63d78aa415b8814808",
+    "results/COAD_validation.tsv.gz": "7ff020deab9bffc3f019563a12fba1d3adfd712844ddd839d0bca645a7a64ec3",
+    "results/COAD_case_support.tsv.gz": "0c572d10b3fc84a727dbd64dad361ccfd584f9253fea57d391219e7d3fa2c847",
+    "results/COAD_failures.tsv.gz": "27e393a2a50928f411ffb1bb7f78450d0840c7d4348117b6cd63ff7afd754b9a",
+    "results/COAD_concentration.tsv.gz": "f3750c3414941b8e8d14e872880f187f275c1485ac86774b55c877accb6c62b3",
+    "results/COAD_replicates.npz": "8cfaf3f2c46bbb064b9740c32a9958f4222e1fc138163a6374734d5d1586e9cb"
+  },
+  "case_count": 96
+}

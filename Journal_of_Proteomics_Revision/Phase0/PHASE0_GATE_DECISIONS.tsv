@@ -1,0 +1,9 @@
+gate	status	evidence
+G1	PASS	official scope explicitly permits computational integrated proteomics; detailed author guide blocked
+G2	PARTIAL	distinct conditional estimand remains; broad novelty weakened by direct competitors
+G3	PARTIAL	reproducible matrices; transform,purity estimator,normalization and tissue match unresolved
+G4	PASS	strict common support3126; detectable-gene selection documented
+G5	PARTIAL	analytic reference defined; new fixed-set SE and CI calibration not performed
+G6	PARTIAL	shared-weight protocol and synthetic smoke viable; real calibration not authorized or passed
+G7	PASS	within-cancer repeated CV design feasible; no prediction results yet
+G8	PARTIAL	resources sufficient for bounded work; biological added value remains conditional

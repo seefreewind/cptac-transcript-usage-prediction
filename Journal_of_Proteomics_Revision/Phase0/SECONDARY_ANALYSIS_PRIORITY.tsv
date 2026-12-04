@@ -1,0 +1,8 @@
+analysis	priority	qualification	hypothesis_and_controls	multiplicity
+MANE/APPRIS	P1	available;imbalanced	annotation source;control expression,coverage,transcript count,cancer	BH all secondary tests and A/B
+P variability	P1	available summaries;gene-level reconstruction needed	continuous SD;control N and coverage;not mechanism	same family
+Transcript count/detectability	P1	available	selection/control analysis;not independent validation	same family
+Structural S2/S1	P2	available historical result	reuse restrained contrast;adjust annotation opportunity	same family
+CORUM membership	P2 CONDITIONAL	version and ID mapping not frozen	stoichiometry hypothesis;coverage/expression controls	same family
+Protein half-life	DEFER	no qualified matched annotation	tissue mismatch and confounding unresolved	not tested
+High-increment gene enrichment	DEFER	selection risk	no fishing;continuous prespecified annotation comparison instead	not tested

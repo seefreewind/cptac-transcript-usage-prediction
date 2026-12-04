@@ -1,0 +1,11 @@
+{
+  "fingerprint": "30dd8230089b19f4e1e91f0bff5e63ec27b85b9c78fdb73363ef70fba3859951",
+  "table_sha256": "092cbbcafa42af263c63b392ad2798f8b0eb5a124caf912d5eb3ff7cad75897c",
+  "null_sha256": "9c29e199d0d12e2751d4f9cf7c7a188b15206b897cbaf3bdb29ccc1094a91416",
+  "scenario": "D_t3",
+  "first": 1100,
+  "last": 1149,
+  "outer_completed": 50,
+  "inner_per_outer": 1999,
+  "block_seconds": 5.643988132476807
+}

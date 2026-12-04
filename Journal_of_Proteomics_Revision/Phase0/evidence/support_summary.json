@@ -1,0 +1,502 @@
+{
+  "candidate_n": 10795,
+  "common_A": 3200,
+  "common_B": 3126,
+  "strict20": 3126,
+  "sets": [
+    {
+      "cancer": "BRCA",
+      "representation": "A",
+      "n_success": 5988,
+      "n_within_cancer_AB": 5906,
+      "n_all10_same_representation": 3200,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.5220440881763527,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9863059452237809
+    },
+    {
+      "cancer": "BRCA",
+      "representation": "B",
+      "n_success": 5906,
+      "n_within_cancer_AB": 5906,
+      "n_all10_same_representation": 3126,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.5292922451743989,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9863059452237809
+    },
+    {
+      "cancer": "CCRCC",
+      "representation": "A",
+      "n_success": 5415,
+      "n_within_cancer_AB": 5375,
+      "n_all10_same_representation": 3200,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.5772853185595568,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9926131117266851
+    },
+    {
+      "cancer": "CCRCC",
+      "representation": "B",
+      "n_success": 5375,
+      "n_within_cancer_AB": 5375,
+      "n_all10_same_representation": 3126,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.5815813953488372,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9926131117266851
+    },
+    {
+      "cancer": "COAD",
+      "representation": "A",
+      "n_success": 4010,
+      "n_within_cancer_AB": 3949,
+      "n_all10_same_representation": 3200,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.7795511221945137,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.984788029925187
+    },
+    {
+      "cancer": "COAD",
+      "representation": "B",
+      "n_success": 3949,
+      "n_within_cancer_AB": 3949,
+      "n_all10_same_representation": 3126,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.7915928083059002,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.984788029925187
+    },
+    {
+      "cancer": "GBM",
+      "representation": "A",
+      "n_success": 6216,
+      "n_within_cancer_AB": 6171,
+      "n_all10_same_representation": 3200,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.502895752895753,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9927606177606177
+    },
+    {
+      "cancer": "GBM",
+      "representation": "B",
+      "n_success": 6171,
+      "n_within_cancer_AB": 6171,
+      "n_all10_same_representation": 3126,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.5065629557608167,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9927606177606177
+    },
+    {
+      "cancer": "HNSCC",
+      "representation": "A",
+      "n_success": 5710,
+      "n_within_cancer_AB": 5659,
+      "n_all10_same_representation": 3200,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.547460595446585,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9910683012259195
+    },
+    {
+      "cancer": "HNSCC",
+      "representation": "B",
+      "n_success": 5659,
+      "n_within_cancer_AB": 5659,
+      "n_all10_same_representation": 3126,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.5523944159745539,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9910683012259195
+    },
+    {
+      "cancer": "LSCC",
+      "representation": "A",
+      "n_success": 6577,
+      "n_within_cancer_AB": 6528,
+      "n_all10_same_representation": 3200,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.47529268663524404,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9925497947392428
+    },
+    {
+      "cancer": "LSCC",
+      "representation": "B",
+      "n_success": 6528,
+      "n_within_cancer_AB": 6528,
+      "n_all10_same_representation": 3126,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.4788602941176471,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9925497947392428
+    },
+    {
+      "cancer": "LUAD",
+      "representation": "A",
+      "n_success": 6263,
+      "n_within_cancer_AB": 6224,
+      "n_all10_same_representation": 3200,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.4991218266006706,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9937729522593006
+    },
+    {
+      "cancer": "LUAD",
+      "representation": "B",
+      "n_success": 6224,
+      "n_within_cancer_AB": 6224,
+      "n_all10_same_representation": 3126,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.5022493573264781,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9937729522593006
+    },
+    {
+      "cancer": "OV",
+      "representation": "A",
+      "n_success": 4317,
+      "n_within_cancer_AB": 4230,
+      "n_all10_same_representation": 3200,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.7241139680333565,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9798471160528145
+    },
+    {
+      "cancer": "OV",
+      "representation": "B",
+      "n_success": 4230,
+      "n_within_cancer_AB": 4230,
+      "n_all10_same_representation": 3126,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.7390070921985815,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9798471160528145
+    },
+    {
+      "cancer": "PDAC",
+      "representation": "A",
+      "n_success": 5282,
+      "n_within_cancer_AB": 5246,
+      "n_all10_same_representation": 3200,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.5918212798182506,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9931843998485422
+    },
+    {
+      "cancer": "PDAC",
+      "representation": "B",
+      "n_success": 5246,
+      "n_within_cancer_AB": 5246,
+      "n_all10_same_representation": 3126,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.5958825772016775,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9931843998485422
+    },
+    {
+      "cancer": "UCEC",
+      "representation": "A",
+      "n_success": 5549,
+      "n_within_cancer_AB": 5498,
+      "n_all10_same_representation": 3200,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.5633447468012255,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9908091548026672
+    },
+    {
+      "cancer": "UCEC",
+      "representation": "B",
+      "n_success": 5498,
+      "n_within_cancer_AB": 5498,
+      "n_all10_same_representation": 3126,
+      "n_strict20": 3126,
+      "strict_fraction_success": 0.5685703892324482,
+      "strict_fraction_candidates": 0.28957850856878187,
+      "within_AB_jaccard": 0.9908091548026672
+    }
+  ],
+  "selection": {
+    "candidates": {
+      "n": 10795,
+      "MANE_n": 9927,
+      "APPRIS_n": 868,
+      "median_isoform_rows": 3
+    },
+    "strict20": {
+      "n": 3126,
+      "MANE_n": 2965,
+      "APPRIS_n": 161,
+      "median_isoform_rows": 3.0
+    },
+    "excluded_strict": {
+      "n": 7669,
+      "MANE_n": 6962,
+      "APPRIS_n": 707,
+      "median_isoform_rows": 3
+    },
+    "common_A": {
+      "n": 3200,
+      "MANE_n": 3032,
+      "APPRIS_n": 168,
+      "median_isoform_rows": 3.0
+    },
+    "common_B": {
+      "n": 3126,
+      "MANE_n": 2965,
+      "APPRIS_n": 161,
+      "median_isoform_rows": 3.0
+    }
+  },
+  "n_complete": {
+    "BRCA_A_strict20": {
+      "n": 3126,
+      "median": 109.0
+    },
+    "BRCA_A_other_success": {
+      "n": 2862,
+      "median": 109.0
+    },
+    "BRCA_A_excluded_candidates": {
+      "n": 4807,
+      "median": 0
+    },
+    "BRCA_B_strict20": {
+      "n": 3126,
+      "median": 109.0
+    },
+    "BRCA_B_other_success": {
+      "n": 2780,
+      "median": 109.0
+    },
+    "BRCA_B_excluded_candidates": {
+      "n": 4889,
+      "median": 0
+    },
+    "CCRCC_A_strict20": {
+      "n": 3126,
+      "median": 103.0
+    },
+    "CCRCC_A_other_success": {
+      "n": 2289,
+      "median": 103
+    },
+    "CCRCC_A_excluded_candidates": {
+      "n": 5380,
+      "median": 0.0
+    },
+    "CCRCC_B_strict20": {
+      "n": 3126,
+      "median": 103.0
+    },
+    "CCRCC_B_other_success": {
+      "n": 2249,
+      "median": 103
+    },
+    "CCRCC_B_excluded_candidates": {
+      "n": 5420,
+      "median": 0.0
+    },
+    "COAD_A_strict20": {
+      "n": 3126,
+      "median": 95.0
+    },
+    "COAD_A_other_success": {
+      "n": 884,
+      "median": 95.0
+    },
+    "COAD_A_excluded_candidates": {
+      "n": 6785,
+      "median": 0
+    },
+    "COAD_B_strict20": {
+      "n": 3126,
+      "median": 95.0
+    },
+    "COAD_B_other_success": {
+      "n": 823,
+      "median": 95
+    },
+    "COAD_B_excluded_candidates": {
+      "n": 6846,
+      "median": 0.0
+    },
+    "GBM_A_strict20": {
+      "n": 3126,
+      "median": 98.0
+    },
+    "GBM_A_other_success": {
+      "n": 3090,
+      "median": 98.0
+    },
+    "GBM_A_excluded_candidates": {
+      "n": 4579,
+      "median": 0
+    },
+    "GBM_B_strict20": {
+      "n": 3126,
+      "median": 98.0
+    },
+    "GBM_B_other_success": {
+      "n": 3045,
+      "median": 98
+    },
+    "GBM_B_excluded_candidates": {
+      "n": 4624,
+      "median": 0.0
+    },
+    "HNSCC_A_strict20": {
+      "n": 3126,
+      "median": 107.0
+    },
+    "HNSCC_A_other_success": {
+      "n": 2584,
+      "median": 107.0
+    },
+    "HNSCC_A_excluded_candidates": {
+      "n": 5085,
+      "median": 0
+    },
+    "HNSCC_B_strict20": {
+      "n": 3126,
+      "median": 107.0
+    },
+    "HNSCC_B_other_success": {
+      "n": 2533,
+      "median": 107
+    },
+    "HNSCC_B_excluded_candidates": {
+      "n": 5136,
+      "median": 0.0
+    },
+    "LSCC_A_strict20": {
+      "n": 3126,
+      "median": 107.0
+    },
+    "LSCC_A_other_success": {
+      "n": 3451,
+      "median": 107
+    },
+    "LSCC_A_excluded_candidates": {
+      "n": 4218,
+      "median": 0.0
+    },
+    "LSCC_B_strict20": {
+      "n": 3126,
+      "median": 107.0
+    },
+    "LSCC_B_other_success": {
+      "n": 3402,
+      "median": 107.0
+    },
+    "LSCC_B_excluded_candidates": {
+      "n": 4267,
+      "median": 0
+    },
+    "LUAD_A_strict20": {
+      "n": 3126,
+      "median": 108.0
+    },
+    "LUAD_A_other_success": {
+      "n": 3137,
+      "median": 108
+    },
+    "LUAD_A_excluded_candidates": {
+      "n": 4532,
+      "median": 0.0
+    },
+    "LUAD_B_strict20": {
+      "n": 3126,
+      "median": 108.0
+    },
+    "LUAD_B_other_success": {
+      "n": 3098,
+      "median": 108.0
+    },
+    "LUAD_B_excluded_candidates": {
+      "n": 4571,
+      "median": 0
+    },
+    "OV_A_strict20": {
+      "n": 3126,
+      "median": 78.0
+    },
+    "OV_A_other_success": {
+      "n": 1191,
+      "median": 78
+    },
+    "OV_A_excluded_candidates": {
+      "n": 6478,
+      "median": 0.0
+    },
+    "OV_B_strict20": {
+      "n": 3126,
+      "median": 78.0
+    },
+    "OV_B_other_success": {
+      "n": 1104,
+      "median": 78.0
+    },
+    "OV_B_excluded_candidates": {
+      "n": 6565,
+      "median": 0
+    },
+    "PDAC_A_strict20": {
+      "n": 3126,
+      "median": 105.0
+    },
+    "PDAC_A_other_success": {
+      "n": 2156,
+      "median": 105.0
+    },
+    "PDAC_A_excluded_candidates": {
+      "n": 5513,
+      "median": 0
+    },
+    "PDAC_B_strict20": {
+      "n": 3126,
+      "median": 105.0
+    },
+    "PDAC_B_other_success": {
+      "n": 2120,
+      "median": 102.0
+    },
+    "PDAC_B_excluded_candidates": {
+      "n": 5549,
+      "median": 0
+    },
+    "UCEC_A_strict20": {
+      "n": 3126,
+      "median": 86.0
+    },
+    "UCEC_A_other_success": {
+      "n": 2423,
+      "median": 86
+    },
+    "UCEC_A_excluded_candidates": {
+      "n": 5246,
+      "median": 0.0
+    },
+    "UCEC_B_strict20": {
+      "n": 3126,
+      "median": 86.0
+    },
+    "UCEC_B_other_success": {
+      "n": 2372,
+      "median": 86.0
+    },
+    "UCEC_B_excluded_candidates": {
+      "n": 5297,
+      "median": 0
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "batches": 100,
+  "gene_repeat_rows": 4318000,
+  "expected_training_eligibility_rows": 21590000,
+  "sampled_valid_gene_representation_support_metrics": 4376,
+  "random_audit_seed": 712849301,
+  "unique_production_fingerprints": 1,
+  "unchanged_production_code_fingerprint": "b9a08abf94cb84c3c7ae11d2f7d4fd3803c51b28dbf6f1081af843ac43ce77f9",
+  "historical_S_membership_preserved": true
+}

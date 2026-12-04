@@ -1,0 +1,7 @@
+check	value	status
+candidate_unique_versioned	10795	PASS
+A_common	3200	PASS
+B_common	3126	PASS
+strict20	3126	PASS
+B_common_equals_strict_members	1	PASS
+Phase0_members_equal	1	PASS

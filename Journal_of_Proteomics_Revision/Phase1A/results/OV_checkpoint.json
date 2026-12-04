@@ -1,0 +1,18 @@
+{
+  "cancer": "OV",
+  "fingerprint": "2de08c4f74c17632ffa7f146b0520b2c6345a8cf643ff28b9b3c0627347d9193",
+  "payload_hashes": {
+    "results/OV_estimates.tsv.gz": "2ad2929f0e138e542d3d065f45d18dcf11c20b222a99cebc3ef666bd883ad371",
+    "results/OV_replicates.tsv.gz": "de4ef7a8e456c0db548f0716cd847a6bba53b434e041c7924265ba854a69a737",
+    "results/OV_failures.tsv.gz": "0c0025c9857947d8b88e28bd987434c786e385bea7d53a85c6e27128848862a0",
+    "results/OV_validation.tsv.gz": "f6220d75f1f353aa92892130c5258e47c5ad427f8683c115afb0637a4fc3c117",
+    "results/OV_matched.tsv.gz": "2a014424ffc5eda60761f6f5ac3639ba5da5c106b217478666944b198a287878",
+    "results/OV_genes.tsv.gz": "2787c2511c577cbfb3854a83d9de39f74f80f152d4d071bc6acc4055540506af",
+    "results/OV_selection.tsv.gz": "87aa764543e9a0ab53a33599f201ab897b132a347bc5c1a1eae9ce2b939d45c8",
+    "results/OV_contrasts.tsv.gz": "8ff41ec183cbe765e64e93d340322a621ef2721b8de9ecf63fe212be7babbcef",
+    "results/OV_methods.tsv.gz": "29503db46a8b9be436dcc23f9aeb8be2026d63ea80b4f86aa9a26caba33c6ed4"
+  },
+  "elapsed_seconds": 34.821104288101196,
+  "peak_rss_bytes": 1348091904,
+  "S3_genes": 3126
+}

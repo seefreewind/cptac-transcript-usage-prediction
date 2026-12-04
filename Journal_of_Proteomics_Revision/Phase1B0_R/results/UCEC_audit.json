@@ -1,0 +1,24 @@
+{
+  "fingerprint": "c743717b2b3270fafba91b3d4476e68fa3ac8a8430add66ab5f2db4340ea792a",
+  "sha256": "bcaf2608f3e1244147ce7da1805af9eb18214c38dfaaa189a07a34a191cc5c6b",
+  "input_hashes": [
+    {
+      "cancer": "UCEC",
+      "layer": "rna_isoform",
+      "path": "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/UCEC/UCEC_RNAseq_isoform_FPKM_log2_Tumor.txt",
+      "sha256_before": "2c66cd5c8b455ad27fe1639ac6ad3633fb79a42984baa6931d5e77be58b38e9e"
+    },
+    {
+      "cancer": "UCEC",
+      "layer": "cnv",
+      "path": "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/UCEC/UCEC_WES_CNV_gene_ratio_log2.txt",
+      "sha256_before": "8898d23779c1f04f9716335ae8e18084f2e4332b87b6edf6ef8af13719ddb60f"
+    },
+    {
+      "cancer": "UCEC",
+      "layer": "phenotype",
+      "path": "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/UCEC/UCEC_phenotype.txt",
+      "sha256_before": "89ddc8c4953184d32a592cf0240ba97658fc2bb78e7caa37ab90dd74dd5e87ad"
+    }
+  ]
+}

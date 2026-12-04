@@ -1,0 +1,18 @@
+{
+  "cancer": "UCEC",
+  "fingerprint": "2de08c4f74c17632ffa7f146b0520b2c6345a8cf643ff28b9b3c0627347d9193",
+  "payload_hashes": {
+    "results/UCEC_estimates.tsv.gz": "8555928469b74995d6d0dd9e293788efc9d8c4d3f094afec6f659553c13cdc21",
+    "results/UCEC_replicates.tsv.gz": "cd607c2567666b3a74f3605aa53b3eacfe34ec40960338cca496f907271fa612",
+    "results/UCEC_failures.tsv.gz": "5a5f048af7d6d755aa4c3c4c11d6bb9ae98844b04e26147d717b7879d1c4dce8",
+    "results/UCEC_validation.tsv.gz": "68091fb0a55c5e22d1a8f01a51e3fc5d2cb1d656110d2efe8ca41e5481a6e6a8",
+    "results/UCEC_matched.tsv.gz": "1b83505a2a5b8ab22979495f4f38f0b8934360e4a5d612ee982720246aaf2b4a",
+    "results/UCEC_genes.tsv.gz": "59648040b47684854ef5cb9bfa8189c83a658c17187a708dfad1b4b222e37ea9",
+    "results/UCEC_selection.tsv.gz": "52ee46b67b27e73c7e97f791e8b22580ea1e2c86f129588506e55400a82be74d",
+    "results/UCEC_contrasts.tsv.gz": "048dc7159501b8144e43243235f9d8fd7118435f72944b0f9987a63f4b1226cb",
+    "results/UCEC_methods.tsv.gz": "d371dd141a1751f4d36ba359aca44c8fd00ea61e7dcea7708d50361681ab9ef1"
+  },
+  "elapsed_seconds": 43.468043088912964,
+  "peak_rss_bytes": 1348091904,
+  "S3_genes": 3126
+}

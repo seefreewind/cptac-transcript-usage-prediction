@@ -1,0 +1,11 @@
+{
+  "fingerprint": "30dd8230089b19f4e1e91f0bff5e63ec27b85b9c78fdb73363ef70fba3859951",
+  "table_sha256": "c244b0ae516ca93f25ea952e17b0181ab933d9228de56dc90de992ced5e77d47",
+  "null_sha256": "7e3a7e419ba9a189ff8ed3079ca8298c4351b2eb5c979f4d863344e7400b48b4",
+  "scenario": "B_purity",
+  "first": 1550,
+  "last": 1599,
+  "outer_completed": 50,
+  "inner_per_outer": 1999,
+  "block_seconds": 4.83495306968689
+}

@@ -1,0 +1,15 @@
+{
+  "fingerprint": "20a2110363d95066217f18f2a27f3b899e7353601884410f5e01d7342cec4d55",
+  "payload_hashes": {
+    "results/BRCA_genes.tsv.gz": "f466ffee1443988e1cb80482fda094a360e3deb4bc8348e983ad79c886d1b2cd",
+    "results/BRCA_estimates.tsv.gz": "b34884709b5836e0b62ca3e7074db24b272240a3220fa44b12d76b4a53c8f1b6",
+    "results/BRCA_diagnostics.tsv.gz": "2002a380832e5bdfea6aa28aeb0827c66ccd7b9b51a88e0ccb254f338cfc8aeb",
+    "results/BRCA_excluded_audit.tsv.gz": "99b94472ed6c6cd693bdeb1dfc09bac08da520e22affc48ce97ee1f750e03d0b",
+    "results/BRCA_validation.tsv.gz": "82425785542db028af7adec6e6bf369ec54ea7eb270f5392d69765abd2556062",
+    "results/BRCA_case_support.tsv.gz": "16d55bec8880df4b8514558da7048f6aaa15bce0e26aaf0bb60c9d53bb3bb1ec",
+    "results/BRCA_failures.tsv.gz": "28785c1fa98c75b9a6ae33eab4cbfe5a7e6b33f4a49f67dca3fd210b37513398",
+    "results/BRCA_concentration.tsv.gz": "52b98009934efa972349a452200b0207f6b995332cc6032498f9b6ccd6c0491e",
+    "results/BRCA_replicates.npz": "ca631a0b17bc2738d868cd81eb3af58b5145c5112700d3428e1e749ebb574af3"
+  },
+  "case_count": 121
+}

@@ -1,0 +1,18 @@
+{
+  "cancer": "LUAD",
+  "fingerprint": "2de08c4f74c17632ffa7f146b0520b2c6345a8cf643ff28b9b3c0627347d9193",
+  "payload_hashes": {
+    "results/LUAD_estimates.tsv.gz": "a7638e90a233b6cda3430bc043f83dee4839fcbfc0769294cbe21d838b9b7a08",
+    "results/LUAD_replicates.tsv.gz": "5a7bea3b5dcc877fa906cd66ac2978c314ca925a1343ebe849b88def5d537910",
+    "results/LUAD_failures.tsv.gz": "8a1ad531a1a59272142bc4ece013177b44a84c774d87b087b9792c274049107d",
+    "results/LUAD_validation.tsv.gz": "eaf28af9ddea1ef3dd1aef00e09b21e777847cc02d89c3637a61525343b74243",
+    "results/LUAD_matched.tsv.gz": "2e69458aa4110d66a6be1e88b62aa1f22b7267a6b634b31f7b308450e10c8e6b",
+    "results/LUAD_genes.tsv.gz": "3c2fc38b144b7ede21a67249a89034d9864fa1507a8a66f58fd2c7b672ba8741",
+    "results/LUAD_selection.tsv.gz": "a9001a394d50c80a86eb2906c36a2dd82128c07320b42b508f12d3402d4e13a8",
+    "results/LUAD_contrasts.tsv.gz": "29cac977f91ca124a7ef1b97a723b9e61b54fb5b21ebe2dd9d520bacf046246c",
+    "results/LUAD_methods.tsv.gz": "786162656dea192a055a72091844e61b59fc24be1ce6312e90b7f3225a54618c"
+  },
+  "elapsed_seconds": 57.49448204040527,
+  "peak_rss_bytes": 1348091904,
+  "S3_genes": 3126
+}

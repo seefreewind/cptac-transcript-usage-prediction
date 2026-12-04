@@ -1,0 +1,9 @@
+gate	status	reason
+G1	PASS	2290 historical/input assets unchanged before/after; both membership hashes exact
+G2	PARTIAL	Implemented case splits/training-only filtering pass; upstream source normalization and aliquot/batch harmonization cannot be fully reconstructed
+G3	PASS	32 preflight checks, frozen projection/prediction guards and all training failures retained; failure is recorded rather than hidden
+G4	PASS	Exact train/test disjointness, M0/M1 prediction masks and shared A/B scoring masks verified in every shard
+G5	PASS	100/100 cancer-repeat batches; 20 native cancer/RNA combinations plus common-support sensitivity; all 10795 candidates retained in logs
+G6	PASS	Native and retrained common-case A/B supports separated; exact 3116 historical membership retained and fixed-target NA rule respected
+G7	PASS	Descriptive internal prediction only; no fold tests, sampling CI, empirical calibration or different-estimand bias subtraction
+G8	PARTIAL	Narrow principal-proportion incremental-prediction contribution; established CPTAC protein-prediction literature and no new mechanism/external validation

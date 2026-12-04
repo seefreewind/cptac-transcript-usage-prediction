@@ -1,0 +1,15 @@
+{
+  "fingerprint": "20a2110363d95066217f18f2a27f3b899e7353601884410f5e01d7342cec4d55",
+  "payload_hashes": {
+    "results/PDAC_genes.tsv.gz": "9caaa2c6f60ca06133d1bf93796e38e094c4053273813870f0449770ab294833",
+    "results/PDAC_estimates.tsv.gz": "72a6dc6a9922486d3c944abd81bd74935886361d88e42c812e87288ddade8b6c",
+    "results/PDAC_diagnostics.tsv.gz": "fcce18f47f50105f9801b66500eae8345761f8b1c774941a89149043fbf0b446",
+    "results/PDAC_excluded_audit.tsv.gz": "abbd36bc55ecb7f1f7ee49082c8daa524ca819710ae9e0ea39f7a35b64e091f7",
+    "results/PDAC_validation.tsv.gz": "df2c8c49a1f08526390594a4228f807c2039b98b96beda2eb3da229af2865b80",
+    "results/PDAC_case_support.tsv.gz": "d39ca0c4055ca225719a48220575f476f07bb26a228c8ad2ed0b30e5a3f45b33",
+    "results/PDAC_failures.tsv.gz": "d8edcd907651d19a8d251cc5decf6223ea42ff3920274dfbd6ddee8d98419cab",
+    "results/PDAC_concentration.tsv.gz": "36898d0a0a21ae95303ac3b60d344e0e2ff4abb7d22e11424787d149fe84a09a",
+    "results/PDAC_replicates.npz": "0147be283efd1fa2c9b151da92c888df1cdf9a841c3ed9558d4c77eae8be0d07"
+  },
+  "case_count": 105
+}

@@ -1,0 +1,10 @@
+{
+  "required_deliverables": 22,
+  "all_required_present": true,
+  "historical_assets_unchanged": 2918,
+  "independent_prediction_max_relative_error": 5.575287922865797e-12,
+  "all_new_files_within_current_phase": true,
+  "no_manuscript_modification": true,
+  "no_archive_update": true,
+  "final_decision": "READY_FOR_BMC_GENOMICS_REWRITE"
+}

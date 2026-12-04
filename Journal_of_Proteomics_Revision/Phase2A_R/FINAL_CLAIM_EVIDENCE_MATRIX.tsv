@@ -1,0 +1,15 @@
+claim_id	status	claim	evidence_file	boundary
+A	CONDITIONAL	主要转录本比例提供有限样本内额外解释量	Phase1A_R/S2_DS3116_META_ANALYSIS.tsv	A raw=.0255992; B=.0250784；事后稳定集合条件推断，非外部收益
+B	CONDITIONAL	统一基因组成后仍存在癌种异质性	Phase1A_R/S2_DS3116_META_ANALYSIS.tsv	A I2=.90723; B=.90475；PI跨越.02；共同基因不等于共同病例
+C	DESCRIPTIVE_ONLY	观察增量高于指定解析参考	Phase1A_R/S2_DS3116_META_ANALYSIS.tsv	analytic excess A=.0149616, B=.0144348；不是已验证真实经验零校准或无偏效应
+D	SUPPORTED	冻结模型和可评价总体下两表示未产生一致平均样本外收益	FINAL_PREDICTIVE_SUMMARY.tsv	native20/20癌种表示及200/200重复均负；共同支持及S pooled均负；不证明等于零
+E	SUPPORTED	原始增量幅度依赖RNA表示与分析支持	AB_SUPPORT_DECOMPOSITION.tsv	native/common A幅度差巨大；训练/资格/测试/分母/权重联合变化不可唯一拆因
+F	SUPPORTED	样本内解释增量不保证本研究的平均样本外收益	results/HISTORICAL_S_RANK_REPRODUCTION.tsv	高秩相关与负平均增量并存；不声称所有高样本内基因失败
+G	CONDITIONAL	最主要极端预测损失有可核验来源	EXTREME_LOSS_MECHANISM_AUDIT.tsv; INDEPENDENT_PREDICTION_REPRODUCTION.tsv	有界独立复算支持外推与表示地板；部分折UNRESOLVED，不泛化全部异常
+X1	NOT_ESTABLISHED	所有转录本组成信息均无预测价值	NA	只测试一个主要比例及冻结线性模型
+X2	NOT_ESTABLISHED	主要转录本比例不存在任何生物学作用	NA	预测阴性不能排除生物作用
+X3	NOT_ESTABLISHED	预测增量已被证明等于零	NA	未作等效性推断；观察均值负且有限支持
+X4	NOT_ESTABLISHED	已完成外部验证	NA	仅源队列内部病例留出
+X5	NOT_ESTABLISHED	获得无偏生物学效应	NA	分析性/条件性指标，不是因果效应
+X6	NOT_ESTABLISHED	已完成真实CPTAC经验零校准	NA	仅12基因合成面板限定资格
+X7	NOT_ESTABLISHED	已验证蛋白异构体功能损失	NA	基因级蛋白结局，未测异构体功能

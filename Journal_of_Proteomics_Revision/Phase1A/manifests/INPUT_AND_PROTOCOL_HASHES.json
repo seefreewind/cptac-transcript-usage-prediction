@@ -1,0 +1,5 @@
+{
+  "historical_input_manifest_sha256": "bbee7c4835f10e5bda01e8f561d1f9dc5666156220b860fa819f998720b62703",
+  "config_sha256": "df38cf627ec8d551aa5dbea038f208c571de687260dc0c0bce44ee4bbdf9a94f",
+  "batch_reference": "Every cancer checkpoint references code/config fingerprint and payload hashes; all source input paths and hashes are in the historical input manifest."
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "path": "/Users/zy/Downloads/Molecular & Cellular Proteomics投稿/Cover letter.docx",
+    "bytes": 37953,
+    "sha256": "27c8ad9895a452b31f19945d5cad2465cc0df820653bb49b4bd2aa1ec20865b8",
+    "zip_test": null,
+    "paragraphs": 15
+  },
+  {
+    "path": "/Users/zy/Downloads/Molecular & Cellular Proteomics投稿/Main manuscript.docx",
+    "bytes": 568698,
+    "sha256": "b1d3f7a04d2ab065d2310236db2d0ec3fb774ec38b27ae463424384b2166007e",
+    "zip_test": null,
+    "paragraphs": 405
+  },
+  {
+    "path": "/Users/zy/Downloads/Molecular & Cellular Proteomics投稿/Supplementary data .xlsx",
+    "bytes": 40345594,
+    "sha256": "0ea7c0fb5a9faf2874adf94421c5a75afd8e34b89622fc71f2119c0cffa97b4a",
+    "zip_test": null,
+    "sheet_names": [
+      "Contents",
+      "S1c",
+      "S1d",
+      "S4b"
+    ]
+  },
+  {
+    "path": "/Users/zy/Downloads/Molecular & Cellular Proteomics投稿/Supplementary materials.docx",
+    "bytes": 562559,
+    "sha256": "611a00e3e775589b51a0eb3cae1f2883ba2a5ab5ab20285b5342ea2fbbec547c",
+    "zip_test": null,
+    "paragraphs": 413
+  },
+  {
+    "path": "/Users/zy/Downloads/Molecular & Cellular Proteomics投稿/Supplementary tables.xlsx",
+    "bytes": 1169681,
+    "sha256": "29359c0992ca8e07590687774f023edf0745134ca3728916244cd967425c6652",
+    "zip_test": null,
+    "sheet_names": [
+      "Contents",
+      "S1a",
+      "S1b",
+      "S2",
+      "S3a",
+      "S3b",
+      "S3c",
+      "S4a",
+      "S5a",
+      "S5b",
+      "S6a",
+      "S6b",
+      "S7a",
+      "S7b",
+      "S8",
+      "Gene overlap",
+      "Jackknife diagnostics",
+      "Jackknife summary",
+      "Jackknife comparison",
+      "Jackknife replicates",
+      "Failed refits",
+      "REML reproduction",
+      "Field definitions",
+      "Variable definitions"
+    ]
+  }
+]

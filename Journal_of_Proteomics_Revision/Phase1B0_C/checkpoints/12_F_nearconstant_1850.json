@@ -1,0 +1,11 @@
+{
+  "fingerprint": "30dd8230089b19f4e1e91f0bff5e63ec27b85b9c78fdb73363ef70fba3859951",
+  "table_sha256": "f6dd4eb92123f2988d475b91bc2f6515c6322ccfd1fc0a599c0d84f7e24ebcec",
+  "null_sha256": "1f773829aae8ae56e93745f1cdbd2997f0cc6cae590d1d792e59d6ff5eb041ff",
+  "scenario": "F_nearconstant",
+  "first": 1850,
+  "last": 1899,
+  "outer_completed": 50,
+  "inner_per_outer": 1999,
+  "block_seconds": 8.782116889953613
+}

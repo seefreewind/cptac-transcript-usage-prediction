@@ -1,0 +1,32 @@
+{
+  "candidate": "HC2_Rademacher",
+  "development_has_eligible": false,
+  "scores": [
+    {
+      "method": "HC2_Rademacher",
+      "development_eligible": false,
+      "score": 0.014022435897435894,
+      "failed_cells": 3
+    },
+    {
+      "method": "HC2_Mammen",
+      "development_eligible": false,
+      "score": 0.01947115384615384,
+      "failed_cells": 6
+    },
+    {
+      "method": "HC3_Rademacher",
+      "development_eligible": false,
+      "score": 0.01474358974358974,
+      "failed_cells": 4
+    },
+    {
+      "method": "HC3_Mammen",
+      "development_eligible": false,
+      "score": 0.018108974358974357,
+      "failed_cells": 6
+    }
+  ],
+  "selection_used_real_effects": false,
+  "diagnostic_only_if_no_development_eligible": true
+}

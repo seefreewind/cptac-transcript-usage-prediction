@@ -1,0 +1,11 @@
+{
+  "fingerprint": "30dd8230089b19f4e1e91f0bff5e63ec27b85b9c78fdb73363ef70fba3859951",
+  "table_sha256": "2d7192ee87c11e65e94dc6d28b570a7eebba411a2b051634b662e10e63ebc844",
+  "null_sha256": "187095eeed4427269c3d7634d8a13b8bce4392373632ba136094c5b3213b9c4e",
+  "scenario": "D_mixture",
+  "first": 1600,
+  "last": 1649,
+  "outer_completed": 50,
+  "inner_per_outer": 1999,
+  "block_seconds": 4.65892219543457
+}

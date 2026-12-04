@@ -1,0 +1,7 @@
+{
+  "cancer_mean_raw_minus_reference_equals_excess_max_abs_error": 8.673617379884035e-18,
+  "negative_excess_retained": true,
+  "postdelete_reference_rule": "actual n and rank; unaffected genes unchanged",
+  "empirical_calibration": false,
+  "status": "PASS"
+}

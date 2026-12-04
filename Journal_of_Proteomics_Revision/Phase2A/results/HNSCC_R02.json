@@ -1,0 +1,18 @@
+{
+  "cancer": "HNSCC",
+  "repeat": 2,
+  "candidate_genes": 10795,
+  "fingerprint": "b9a08abf94cb84c3c7ae11d2f7d4fd3803c51b28dbf6f1081af843ac43ce77f9",
+  "input_matrix_sha256": "77eec6e66a0b559387d4ec523f9ea452b3fa60b31bc002ad45e1bdf94a11dbd5",
+  "fold_sha256": "3fbc71fd4430242e89b073c10fef6480d1c3d4becbc9d95682626d5ea9e29e2f",
+  "seconds": 25.493915625000227,
+  "fit_seconds": 17.846442833000765,
+  "peak_rss_bytes": 590249984,
+  "changed_common_genes": 182,
+  "outputs": {
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/predictions/HNSCC_R02.npz": "7e35699635b4f6c6c7c48d6ec4209285d3812b925268cb563c831fa55fa84a95",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R02_eligibility.tsv.gz": "a89da3e412f380a053cf09f8d03b24722b6ac3bff176c334336c2522fa7b4ee4",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R02_genes.tsv.gz": "e14d24d459d0d8ad9a816278e4582d9a11da0565576515c280cfecc05e4c4248",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R02_failures.tsv.gz": "a74fd219d555e34ef2f9f37178473595169d362fe25592d4c8ab499a49a2ec83"
+  }
+}

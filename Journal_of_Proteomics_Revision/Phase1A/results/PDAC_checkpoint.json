@@ -1,0 +1,18 @@
+{
+  "cancer": "PDAC",
+  "fingerprint": "2de08c4f74c17632ffa7f146b0520b2c6345a8cf643ff28b9b3c0627347d9193",
+  "payload_hashes": {
+    "results/PDAC_estimates.tsv.gz": "3df29a324927fefd00a5ee73d018b95a3b13d1cf735fffdc4016cacb73a8da2a",
+    "results/PDAC_replicates.tsv.gz": "69ffc4d7cebcb0543a8459efef623b57c06c4d2f53cab3780a05af7173829f3b",
+    "results/PDAC_failures.tsv.gz": "9aac8b48a7cc01aeac41ba4fc7c9b3128b1c8bd3e2d5cf3ae1d74af7af433061",
+    "results/PDAC_validation.tsv.gz": "7126080911ecfc9aac4edab1ee043d67843f79427c1d01ba9d51403d7ea70012",
+    "results/PDAC_matched.tsv.gz": "3c2a333d8a27d734113ea0d3ac1785f21494b71d18400f68c2c15c480e0ed403",
+    "results/PDAC_genes.tsv.gz": "706dbad567d2c1635451d11971e9a3957f7732a1aef1d252759a1c00ec27b23a",
+    "results/PDAC_selection.tsv.gz": "33be174750138ab6289cf17d7a40b2093666f9da26fab2d5dc680ff6dcab54c5",
+    "results/PDAC_contrasts.tsv.gz": "9fd993ab32967f76df4dd00259b522dffb7c66fe0289b046876430a51f96c998",
+    "results/PDAC_methods.tsv.gz": "8a5c14bfc93ba5f6e60330aaa654cd336252bce00ed5e76ac2baf3f3f09a62b3"
+  },
+  "elapsed_seconds": 43.45842003822327,
+  "peak_rss_bytes": 1348091904,
+  "S3_genes": 3126
+}

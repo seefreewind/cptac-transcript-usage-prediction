@@ -1,0 +1,18 @@
+{
+  "cancer": "COAD",
+  "repeat": 6,
+  "candidate_genes": 10795,
+  "fingerprint": "b9a08abf94cb84c3c7ae11d2f7d4fd3803c51b28dbf6f1081af843ac43ce77f9",
+  "input_matrix_sha256": "575f8650fb85619e29a8d3eaf6477e13c3e8e2b662c3e69fedeb714bcebeb4d2",
+  "fold_sha256": "8cde7f4ce44764b1c71c91fc3cace60567cb2eeeb785ea078bccfcb68509d21c",
+  "seconds": 15.160652332997415,
+  "fit_seconds": 10.381747458002792,
+  "peak_rss_bytes": 590249984,
+  "changed_common_genes": 137,
+  "outputs": {
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/predictions/COAD_R06.npz": "f748945f91b1bbc312f148cee403cb16074e82a5a1abf2b44d0bdb3ca0ddc0d9",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/COAD_R06_eligibility.tsv.gz": "3680c0a266175a08bd62275af084bb024081357baf69f42cb88001d660e337ce",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/COAD_R06_genes.tsv.gz": "7a501b1363c75f337a32421ca83e7ed125ba5bb1df12a7fddadc15b5abba0806",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/COAD_R06_failures.tsv.gz": "ec040feaa1b1bd017ab844f45e8599231b9b0b305dee33c636ceb5fb83cb432e"
+  }
+}

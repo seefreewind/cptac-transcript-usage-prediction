@@ -1,0 +1,26 @@
+[
+  {
+    "key": "cptac_resource",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10506762/fullTextXML",
+    "status": "BLOCKED",
+    "error": "HTTP Error 500: "
+  },
+  {
+    "key": "linkedomics_paper",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10530292/fullTextXML",
+    "status": "BLOCKED",
+    "error": "HTTP Error 500: "
+  },
+  {
+    "key": "portal_LSCC",
+    "url": "https://linkedomics.org/data_download/CPTAC-pancan-LSCC/",
+    "status": "BLOCKED",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+  },
+  {
+    "key": "kb_download",
+    "url": "https://kb.linkedomics.org/download.php",
+    "status": "BLOCKED",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+  }
+]

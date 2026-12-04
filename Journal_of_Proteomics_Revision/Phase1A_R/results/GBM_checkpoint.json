@@ -1,0 +1,15 @@
+{
+  "fingerprint": "20a2110363d95066217f18f2a27f3b899e7353601884410f5e01d7342cec4d55",
+  "payload_hashes": {
+    "results/GBM_genes.tsv.gz": "992fa352f7e0102de11cd83e9d5f9a7b29b99f53d298b960bd33b80cf9146f55",
+    "results/GBM_estimates.tsv.gz": "d436367031c197fc5238fe72110ce6864952e2f262adb8f637102a4fad7064c0",
+    "results/GBM_diagnostics.tsv.gz": "8a522a4ac07f68dac0172203be13f9c0972097f868f381a7f69cee38d7f05384",
+    "results/GBM_excluded_audit.tsv.gz": "ef22be4e9bc44cd52f1038d9b6c6530a55f8f46bffbac5b3ec6e23a5beaafbde",
+    "results/GBM_validation.tsv.gz": "2672a98c99bdd217380612ca33b6b19b71fd1a9230d1da143a14141bae54da8c",
+    "results/GBM_case_support.tsv.gz": "1bfd386582bc71fb73df2b7c3e7098231c809d84a303f21f2a6b061249539d0e",
+    "results/GBM_failures.tsv.gz": "8225002f6ebb5d2b6a29ea4a9015b69e2f725b16a3671ed3d1b5fa294385d59e",
+    "results/GBM_concentration.tsv.gz": "4d966a01ec6d608adf866bef7aaa09248c443804dbf5d846b7c2a01e65688d34",
+    "results/GBM_replicates.npz": "cc73427ba2b3342780dfdc711ae2c80d57665891c1840b0adbca8873eb5c0d13"
+  },
+  "case_count": 99
+}

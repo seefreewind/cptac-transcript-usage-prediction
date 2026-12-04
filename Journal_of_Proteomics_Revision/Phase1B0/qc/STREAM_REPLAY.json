@@ -1,0 +1,1 @@
+{"status": "PASS", "same_case_AB_weights": "one shared array, indexed by case ID", "deterministic_replay": true, "cancer_streams_independent_keys": true, "repeat_rows_not_identical": true}

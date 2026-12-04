@@ -1,0 +1,24 @@
+{
+  "fingerprint": "c743717b2b3270fafba91b3d4476e68fa3ac8a8430add66ab5f2db4340ea792a",
+  "sha256": "a4010af70ad3212e03cca3d3da0f84ae294100dd9803c130c2dc104965c35a33",
+  "input_hashes": [
+    {
+      "cancer": "PDAC",
+      "layer": "rna_isoform",
+      "path": "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/PDAC/PDAC_RNAseq_isoform_FPKM_log2_Tumor.txt",
+      "sha256_before": "1a6ed463f9c6604cde9082e1dff468500c9651708c8969ffd905d8b074cb53a5"
+    },
+    {
+      "cancer": "PDAC",
+      "layer": "cnv",
+      "path": "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_6/repaired/PDAC/PDAC_WES_CNV_gene_ratio_log2.txt",
+      "sha256_before": "12f2a560765c9a984251afc60201637eefbe063e09e77b8ac37427ef0da67510"
+    },
+    {
+      "cancer": "PDAC",
+      "layer": "phenotype",
+      "path": "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/PDAC/PDAC_phenotype.txt",
+      "sha256_before": "91c4511765e6c99e3e9b1a3711f31d313a1dee408072dafe375fcfc6f1af4a52"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "fingerprint": "30dd8230089b19f4e1e91f0bff5e63ec27b85b9c78fdb73363ef70fba3859951",
+  "table_sha256": "2d30be7e239e8f1b833bbd367e5313bb4244e7c5008f7865b9abb29c7d76ac20",
+  "null_sha256": "4e3d8921f891f6a8532fd593b8fcca819cf8ed037b908c131303d88dd20e16f1",
+  "scenario": "E_real_masks",
+  "first": 50,
+  "last": 99,
+  "outer_completed": 50,
+  "inner_per_outer": 1999,
+  "block_seconds": 9.359430074691772
+}

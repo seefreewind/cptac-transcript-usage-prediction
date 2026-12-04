@@ -1,0 +1,8 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "threads": 1,
+  "seed": 2026112801,
+  "executable": "/opt/homebrew/opt/python@3.11/bin/python3.11"
+}

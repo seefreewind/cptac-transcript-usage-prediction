@@ -1,0 +1,32 @@
+{
+  "title": "Principal Transcript Usage and Protein Abundance Across Ten Cancer Proteogenomic Cohorts: In-Sample Explanatory Value and Out-of-Sample Predictive Performance",
+  "description": "Project-authored analysis code and frozen derived results for 1,027 case-matched tumors across ten CPTAC cohorts. Includes original in-sample models, post hoc numerical-stability sensitivity, limited synthetic method qualification, internal repeated case-level cross-validation and adverse-prediction audits. Large datasets accompany the GitHub release as separately indexed assets; a Zenodo deposit must explicitly include these assets to claim full data preservation.",
+  "creators": [
+    {
+      "name": "CPTAC-Transcript-Usage-Protein-Abundance"
+    }
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "version": "v1.0.0",
+  "keywords": [
+    "CPTAC",
+    "proteogenomics",
+    "transcript usage",
+    "protein abundance",
+    "internal cross-validation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/seefreewind/cptac-transcript-usage-prediction",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24279929",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

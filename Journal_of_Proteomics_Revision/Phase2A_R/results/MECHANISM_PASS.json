@@ -1,0 +1,1 @@
+{"status": "PASS", "selected_cancer_gene_repeat_units": 200, "independent_scalar_fits": 2328, "A_case_records": 26394, "raw_RNA_gene_case_records": 6606, "new_full_cross_validation": false, "counting_unit": "fold x support x representation; independently fitted nested M0/M1 pair"}

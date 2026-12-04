@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "required_deliverables": 10,
+  "historical_entries_unchanged": 514,
+  "full_predictor_designs": 62320,
+  "informative_deletion_designs": 6186123,
+  "near_boundary_designs": 0,
+  "production_kernel_checks": 273,
+  "MP_predictor_checks": 80,
+  "confirmation_executed": false,
+  "real_protein_outcomes_opened": false,
+  "final_decision": "READY_FOR_PHASE1B0_CONFIRMATORY_REVIEW"
+}

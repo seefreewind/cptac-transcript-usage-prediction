@@ -1,0 +1,18 @@
+{
+  "cancer": "BRCA",
+  "repeat": 2,
+  "candidate_genes": 10795,
+  "fingerprint": "b9a08abf94cb84c3c7ae11d2f7d4fd3803c51b28dbf6f1081af843ac43ce77f9",
+  "input_matrix_sha256": "e4a8c6689322c2a8b0c9b4d85d159dd3dcf71fd85253fb2fdf45bd6e4da4f6ae",
+  "fold_sha256": "5094d90af5d9c185261d1b962f70ae98d936d535be8a3246695dc6d5c42d9dd8",
+  "seconds": 23.53015295899968,
+  "fit_seconds": 16.534023625001282,
+  "peak_rss_bytes": 513327104,
+  "changed_common_genes": 262,
+  "outputs": {
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/predictions/BRCA_R02.npz": "0a407c6cbc059b3b49053f44b7ea2da91985784d6f658011f2f103bd21b2f14f",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R02_eligibility.tsv.gz": "8e536c60f0ad53b25695cc3a9e4bba2f5cd75d564ba709500614a98f9b4235fc",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R02_genes.tsv.gz": "5f1e1ab5007b8f9612275eecfddb9ea6b2e138df2248d35dcfec41adba3cd671",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R02_failures.tsv.gz": "871a354b04fa7e81e07df2798e855f4639304d0102e6b2b15de64c52bfd2fa75"
+  }
+}

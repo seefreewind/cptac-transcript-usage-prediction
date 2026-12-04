@@ -1,0 +1,6 @@
+from util import *
+p=O/'PRIMARY_PREDICTIVE_METRIC_REPRODUCTION.tsv';a=pd.read_csv(p,sep='\t');a=a[a.level!='REPEAT'].copy();old=pd.read_csv(P/'CV_CANCER_LEVEL_RESULTS.tsv',sep='\t').set_index(['cancer','support','representation','branch'])
+for i,v in a[a.level=='CANCER'].iterrows():
+ h=old.loc[(v.cancer,v.support,v.representation,v.branch),'delta_r2'];assert np.isclose(v.value,h,rtol=1e-10,atol=1e-10,equal_nan=True);a.loc[i,'historical_value']=h;a.loc[i,'absolute_difference']=abs(v.value-h)
+a.loc[a.level=='POOLED','absolute_difference']=abs(a.loc[a.level=='POOLED','value']-a.loc[a.level=='POOLED','historical_value'])
+r=pd.read_csv(O/'results/INDEPENDENT_REPEAT_METRICS.tsv',sep='\t');h=pd.read_csv(P/'CV_REPEAT_STABILITY.tsv',sep='\t');keys=['cancer','support','representation','branch','repeat'];j=r[keys+['delta_r2']].merge(h[keys+['delta_r2']],on=keys,validate='one_to_one',suffixes=('_new','_old'));assert len(j)==1200 and np.allclose(j.delta_r2_new,j.delta_r2_old,rtol=1e-10,atol=1e-10,equal_nan=True);j=j.rename(columns={'delta_r2_new':'value','delta_r2_old':'historical_value'});j['level']='REPEAT';j['absolute_difference']=abs(j.value-j.historical_value);j['status']='PASS';write(p,pd.concat([a,j],ignore_index=True));print('EXPLICIT_ALL_LEVEL_COMPARISONS_PASS',len(a)+len(j))

@@ -1,0 +1,15 @@
+{
+  "fingerprint": "20a2110363d95066217f18f2a27f3b899e7353601884410f5e01d7342cec4d55",
+  "payload_hashes": {
+    "results/HNSCC_genes.tsv.gz": "00ca63139decf4bc1826b0eef89f381057f925e30daf8278101ca5020fe5a8c8",
+    "results/HNSCC_estimates.tsv.gz": "ce464fed19d1f361036cde2f69253f38f7ee4f812c40382a517d5b1a2804ebc6",
+    "results/HNSCC_diagnostics.tsv.gz": "1878027a90503ccc4bbf1b1507e3e09a4439b0fab6d9e98426a1c248b0e657f5",
+    "results/HNSCC_excluded_audit.tsv.gz": "4ccc4646c0dd9efb20e954f71f21500a95e4a406e920dda9d2771cce40b5ec15",
+    "results/HNSCC_validation.tsv.gz": "bb39071df54cc72708f34c60393dab8971e9c289b61ea375cd6cc051e97005f0",
+    "results/HNSCC_case_support.tsv.gz": "9b0f5ac442163c78dfd41c79f1036cca46659f647bd8d6b9f1a1683c4dd726c4",
+    "results/HNSCC_failures.tsv.gz": "3485a76b63cf754d24647d4ec88283eba9b8b261ee829434be516a5596f5c34f",
+    "results/HNSCC_concentration.tsv.gz": "d6032855fe07413c65f36355b3b0e51ccc81fbc23d7c488d009a60430a745301",
+    "results/HNSCC_replicates.npz": "d96daea2bffc8953d96b7f10bd294ebf781e9b3ae9fe25e0f86e5fe7a7820404"
+  },
+  "case_count": 108
+}

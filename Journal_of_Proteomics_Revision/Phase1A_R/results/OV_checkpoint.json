@@ -1,0 +1,15 @@
+{
+  "fingerprint": "20a2110363d95066217f18f2a27f3b899e7353601884410f5e01d7342cec4d55",
+  "payload_hashes": {
+    "results/OV_genes.tsv.gz": "8402fdb4771feae9b6edc47b8ce7cb1dfadcb359df85d3b8d07f11821d045c00",
+    "results/OV_estimates.tsv.gz": "46fd3a0f8189342b7cad4627650b74e3c8d055900b6fe5c5151eb38b95a86463",
+    "results/OV_diagnostics.tsv.gz": "ee6bb9030fc5feec7940becd23f58b4b8aaa70bfbf79c239fda77dbd4543a7cf",
+    "results/OV_excluded_audit.tsv.gz": "a14fdb5544ecdee6de5f82dcf3067eefdecb4d961f99f6547e7d229891a9b4f8",
+    "results/OV_validation.tsv.gz": "8bd90fce72c7ab7d6c120146637f9571e29ee3671dd161af98fa958b1f9342a4",
+    "results/OV_case_support.tsv.gz": "a47316ba34ccf8822f8b95bca77263ee5212e2e9bdbb8a5ea7f0c76cb41992bb",
+    "results/OV_failures.tsv.gz": "60ee12830001cc65e88387930eed4ff3af755d4b8d53bd37f6a335c9d9dcc5e1",
+    "results/OV_concentration.tsv.gz": "506bb2f080326601c4796636da53a38ab624f160a6092c7ef4e3be2affeb7b4d",
+    "results/OV_replicates.npz": "978a885dd08e2e7895e62911920f7eb76bcc8ae6c5a169eff204c12c927fb1b6"
+  },
+  "case_count": 82
+}

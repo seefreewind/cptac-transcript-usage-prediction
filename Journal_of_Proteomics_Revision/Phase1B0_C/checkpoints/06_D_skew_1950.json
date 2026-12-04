@@ -1,0 +1,11 @@
+{
+  "fingerprint": "30dd8230089b19f4e1e91f0bff5e63ec27b85b9c78fdb73363ef70fba3859951",
+  "table_sha256": "fc2b46b5a77b2711f9b019ebe35253cad67fc986e1c45b5d09153aa1264665ca",
+  "null_sha256": "d59c0eaa3ed8bfaaf168946e5889e3130b6e6675fc1f1210b5dc69c826421441",
+  "scenario": "D_skew",
+  "first": 1950,
+  "last": 1999,
+  "outer_completed": 50,
+  "inner_per_outer": 1999,
+  "block_seconds": 4.252355098724365
+}

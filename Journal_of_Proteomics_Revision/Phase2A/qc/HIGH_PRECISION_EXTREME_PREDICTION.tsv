@@ -1,0 +1,2 @@
+cancer	representation	repeat	fold	gene_id	n_train	n_test	condition	reference_precision_digits	max_absolute_prediction	max_relative_prediction_difference	status
+HNSCC	A	5	1	ENSG00000145321.13	85	22	2464.7562565554904	100	143878.03662587205	1.1428891159262355e-13	PASS_NO_PREDICTION_REPLACEMENT

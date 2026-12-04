@@ -1,0 +1,11 @@
+gate	status	evidence
+G1_HISTORICAL_INTEGRITY	PASS	2918 historical/input assets SHA256 unchanged before/after; both membership hashes exact
+G2_PRIMARY_METRIC	PASS	4318000 gene-support-representation-repeat rows reproduced; all hierarchical means agree
+G3_BOUNDED_PREDICTIONS	PASS	2328 independently fitted M0/M1 pairs; max relative difference 5.57529e-12
+G4_EXTREME_LOSS_SOURCE	PASS_WITH_BOUNDED_UNRESOLVED	Dominant native A tail verified extrapolation; not every selected fold uniquely attributed
+G5_AB_COMPARABILITY	PASS_CONDITIONAL	Native unpaired; common jointly retrained; component causal attribution not identified
+G6_NEGATIVE_CONCLUSION	PASS_RESTRICTED_SCOPE	20/20 native cancer means and 200/200 repeat means negative; no zero-equivalence/general-information-null claim
+G7_COVERAGE_LEAKAGE	PARTIAL_KNOWN_LIMITATION	Candidate-case denominators verified; upstream source preprocessing unresolved; internal-only
+G8_HISTORICAL_SELECTION	CONDITIONAL	S3116 not independent primary/predictive validation; original S2 unchanged
+G9_JOURNAL_READINESS	READY_FOR_BMC_GENOMICS_REWRITE	Scientific audit supports a directional rewrite; no acceptance claim
+G10_SCOPE_STOP	PASS	No new full CV/bootstrap/model/enrichment/manuscript/archive update

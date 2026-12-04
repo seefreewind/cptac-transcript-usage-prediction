@@ -1,0 +1,15 @@
+{
+  "fingerprint": "20a2110363d95066217f18f2a27f3b899e7353601884410f5e01d7342cec4d55",
+  "payload_hashes": {
+    "results/CCRCC_genes.tsv.gz": "08e1150d627f761196fe1432e3595f0143ec0306bbf6fc7d4629934d1448a4f9",
+    "results/CCRCC_estimates.tsv.gz": "b98d551732a8ba1450bc71e39436829e717de3a9e15db8ef976c342c6ddde307",
+    "results/CCRCC_diagnostics.tsv.gz": "2f783b0f96b05cd8d3e1a5515ba00414c8d12444e025207bb20db2b0e0ea8222",
+    "results/CCRCC_excluded_audit.tsv.gz": "1d7ba8d79f44ff1f7380542b4078ffebc2d1a251b2b5171668ea1d347df3075f",
+    "results/CCRCC_validation.tsv.gz": "7c69e968454d2940a0c21e9b575c74c603418df8599ea355b9f0b310e7d22038",
+    "results/CCRCC_case_support.tsv.gz": "7456ddca0162944f75e13ab243957050af3521e25f508c66b975e16c74fa06d1",
+    "results/CCRCC_failures.tsv.gz": "ec6cade92ba0929b5bf995bb5c4e2b29a3c85cd9c4e639995899f8e464e5b40d",
+    "results/CCRCC_concentration.tsv.gz": "a3b8350ce75e0aea20fad3802aa3ca9b2befdaeefba9293fea3a871bb9808747",
+    "results/CCRCC_replicates.npz": "941b26c24cb65726cf8b81ea627495844803e5b3cae372805879c5eb3e78375d"
+  },
+  "case_count": 103
+}

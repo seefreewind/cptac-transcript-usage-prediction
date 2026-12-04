@@ -1,0 +1,18 @@
+{
+  "cancer": "PDAC",
+  "repeat": 3,
+  "candidate_genes": 10795,
+  "fingerprint": "b9a08abf94cb84c3c7ae11d2f7d4fd3803c51b28dbf6f1081af843ac43ce77f9",
+  "input_matrix_sha256": "b76140cbc5d05be981bb9ef816e2e0a522c2cc267694abc80ba2549618ad0368",
+  "fold_sha256": "4e9fff4a9cf69a176686fa8f7e4d87082869713dc1038f0e02a7b25ff6130521",
+  "seconds": 22.219952999999805,
+  "fit_seconds": 14.60531749999791,
+  "peak_rss_bytes": 659488768,
+  "changed_common_genes": 132,
+  "outputs": {
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/predictions/PDAC_R03.npz": "0d8d641ccd43347b039853d2dc304b052015a5552590ac8b00f29e1f06f85a04",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R03_eligibility.tsv.gz": "ab301e099cbab2632dd15a9695436830b7565b27e813e70e2043bbdaa8949e2b",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R03_genes.tsv.gz": "7574f0183779ab361b07c0335e77193ee99e2271e58bae967f1a1208d526b519",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R03_failures.tsv.gz": "d0b0ac23c9149c1c58339229f11bb2cb99509b30f83178e1b646d8691010b74c"
+  }
+}

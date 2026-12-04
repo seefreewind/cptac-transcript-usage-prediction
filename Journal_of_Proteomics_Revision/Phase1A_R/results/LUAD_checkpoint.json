@@ -1,0 +1,15 @@
+{
+  "fingerprint": "20a2110363d95066217f18f2a27f3b899e7353601884410f5e01d7342cec4d55",
+  "payload_hashes": {
+    "results/LUAD_genes.tsv.gz": "11dd8ddf1b4791b83054320d4a9329b9018760682f8e7d513c31e88ddf846e3b",
+    "results/LUAD_estimates.tsv.gz": "1264d29db7712bf251f619483c1738214311b5c52937690a31d81a3adaea5720",
+    "results/LUAD_diagnostics.tsv.gz": "ee854a433dcab1855103e7e7aa10de2f1ea0f0f8eb90fd0a616fc6b1eb27ee32",
+    "results/LUAD_excluded_audit.tsv.gz": "9a518332136bb86b81a3fe4cbcc18bf5eaac4a009a8b532284ab6b30c9cd0eed",
+    "results/LUAD_validation.tsv.gz": "825ee867e3291408e49ceb05492b6a619828cb286cf280223d2b39e56d49473f",
+    "results/LUAD_case_support.tsv.gz": "02d0338b2e8fdc33aab6b9fdb1aedb89dbb1c9368fc3a787eecff4ba3400162e",
+    "results/LUAD_failures.tsv.gz": "3dc226ad500d4f536b3afa0640078f8a29e9fbed49ef7021bcf1555a5c01dc38",
+    "results/LUAD_concentration.tsv.gz": "a69670e2f4a19fe3f25e0a1f9cd028338311c003df24c2890403328439c3e0ee",
+    "results/LUAD_replicates.npz": "84295d6ed5b930da7faf5f65efc8541e9f9df1afa7e070fbacf0be7e9a495b3e"
+  },
+  "case_count": 110
+}

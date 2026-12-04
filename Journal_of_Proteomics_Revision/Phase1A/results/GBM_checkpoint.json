@@ -1,0 +1,18 @@
+{
+  "cancer": "GBM",
+  "fingerprint": "2de08c4f74c17632ffa7f146b0520b2c6345a8cf643ff28b9b3c0627347d9193",
+  "payload_hashes": {
+    "results/GBM_estimates.tsv.gz": "c10d46427680ef4cb5630394914376ef6bc39534fc3433eeac15cad7896af136",
+    "results/GBM_replicates.tsv.gz": "f6ae6db5f8a54ff0ef761fc2afe2f2d6b78d2a6a3f4b09ee22fd31868fed7430",
+    "results/GBM_failures.tsv.gz": "29384b1b2db0d0c3b8dab2760ac6893a694b61eafa2825baf614985ff8b570c9",
+    "results/GBM_validation.tsv.gz": "11fea2ca5cc956ad35f31867c262397cbe8c91e8eedabfb4e09d29979541a53e",
+    "results/GBM_matched.tsv.gz": "e1949c8b3824c262db3cb8fa673c1f95622a7c26476035f9c94e142819b4d031",
+    "results/GBM_genes.tsv.gz": "905413adf3ae7722ed9a7962520801d69c7de362ebea0ad7920b71f05b95951f",
+    "results/GBM_selection.tsv.gz": "1e8f79cc5912835512ce4f79f822c8ff0d93664a380f307808509380b58246ac",
+    "results/GBM_contrasts.tsv.gz": "e937ecf55206bce497728f89dd1694b44e193caf7b6b6dc68bd59d2710f3c2f8",
+    "results/GBM_methods.tsv.gz": "16733aaf6de92d2bc91abe70d92839cb19b2d092bc8bfaae62f97479c8cb6d64"
+  },
+  "elapsed_seconds": 47.297515869140625,
+  "peak_rss_bytes": 1348091904,
+  "S3_genes": 3126
+}

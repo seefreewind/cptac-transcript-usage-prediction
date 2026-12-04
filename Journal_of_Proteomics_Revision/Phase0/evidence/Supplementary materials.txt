@@ -1,0 +1,413 @@
+Supplementary materials
+Supplementary Methods
+These methods describe the implementation underlying the frozen v1.0.0 results and the descriptive reporting completed on 16 November 2026. The revised reporting files accompany the manuscript and await a future public archive update. Numerical models and inferential estimates retain their archived values.
+Sources and scope
+The input manifest records the baseline manuscript SHA256 and source-file hashes. The v1.0.0 release commit is 78db0ac8910f75e7925e04add29f7f3fd293082a, and Zenodo DOI 10.5281/zenodo.24279929 identifies that frozen version. Result-to-figure export was tested locally in a separate working directory. The original reporting revision recorded input-to-analysis reproduction as NOT_EXECUTED_IN_THIS_REVISION. The later primary jackknife reproduction is described in the final section.
+Null reference and retained negative values
+For one added predictor, the classical fixed-design, full-rank nested normal-error null model gives beta-distributed partial R² with mean 1/(df_residual_M1 + 1). This interpretation assumes independent, homoscedastic Gaussian errors. Gene eligibility selection and departures from these error assumptions limit unconditional calibration. Stored null-excess values equal raw partial R² minus this reference for the same successful fit, with negative values retained. Null-excess was summarized descriptively, with additional confidence intervals and meta-analysis left unestimated.
+Common support and cohort comparability
+M0 and M1 use the same complete cases within each gene and transformation. The common-support analysis selects genes successfully fitted under both A and B within each cancer. It retains their original fitted values and transformation-specific case memberships, so A/B case sets may differ. Eligible gene sets also vary across cancers. The dated overlap file reports descriptive gene-ID intersections. Effect estimates and confidence intervals for a common gene set across cancers remain unestimated.
+Jackknife implementation
+The original successful-gene pool defines the active cases. Deleting one active case refits the affected genes, while unaffected genes retain their full-data values. Refits proceed directly to numerical validity checks, bypassing the original 71-case gate. Refit callbacks reject fewer than five remaining observations. The partial_r2_fast function rejects failed standardized designs, rank deficiency and nonpositive reduced RSS. Its validity checks are less restrictive than those of the primary full-fit function and omit a separate residual-P tolerance check. Failed affected refits are excluded from the replicate mean and its denominator. The point estimate remains the full-data mean. The standard error uses deviations of replicate means from their own average, and the interval is centered on the full-data mean. Diagnostics report active-case counts, minimum and maximum contributing-gene counts, cumulative failures and the instability flag. The original diagnostic file is supplied as Supplementary tables.xlsx (worksheet Jackknife diagnostics).
+Threshold origins and chronology
+The 0.02 benchmark applies to raw cancer-level mean partial R² and pooled inference. It appears in the internal analysis plan and lock. The 0.005 secondary benchmark applies to the adjusted S2-minus-S1 contrast. It was chosen as half the approximately 0.01 spread in cancer-level means reported in the preceding audit. Internal documents record each benchmark before its corresponding model-fitting stage. Hash records identify document contents, and the later public release provides a retrospective record. Independent public prospective timing remains unverified. Both benchmarks are study-specific interpretive choices that require independent calibration for clinical utility and broader proteomics applicability.
+Acquisition repair provenance
+Acquisition validation identified damaged or incomplete original copies of BRCA transcript RNA, UCEC gene RNA and PDAC CNV data. The analyses used validated replacement downloads from phase0_6/repaired/ for these three sources. Original copies and manifests were preserved. Acquisition and model-freeze records retain the exact URLs, expected byte counts and replacement SHA256 values. Complete-case support and gene eligibility were determined from the validated inputs.
+Measurement sensitivities and schema
+RSEM and ESTIMATE score replacements start with the primary case memberships and exclude cases with nonnumeric replacement values. Sensitivity outputs retain aggregate means and counts, while gene-by-case membership lists are unavailable. For specific rows, code-based subset checks combined with equal counts can establish identical successful-gene sets. Matching counts alone are insufficient for this assessment. Within-cancer A/B common-gene support and cross-cancer gene-set overlap are reported separately. In S3a, ovarian-exclusion meta-analysis rows have n_cancers = 9 and n_genes = NA. VIF rows without triggered genes retain missing effects and NO_TRIGGERED_GENES. CLR rows retain NOT_RUN_UNDERDEFINED, and missing intervals remain NA.
+Gene-level protein abundance
+The outcome uses stored log₂ protein values. The filename describes reference-intensity-normalized abundance, whereas the portal label is "Log2 MS1 intensity". The exact upstream normalization remains unresolved. NA, NaN, nan, Na and empty fields are parsed as NaN, and incomplete gene-case observations are excluded.
+The source is phase0_5/acquisition/{cancer}/{cancer}_proteomics_gene_abundance_log2_reference_intensity_normalized_Tumor.txt. The first column contains versioned ENSG identifiers, and the remaining columns contain case-level values. Implementation is recorded in phase1a/code/common.py through LAYER_SUFFIX, load_gene_matrix and parse_numeric_row. Verification status is PARTIAL_UPSTREAM_NORMALIZATION_UNRESOLVED.
+WES purity
+The model uses numeric purity values supplied in the source metadata. The accessible frozen metadata leave the specific WES estimator undocumented. Missing tokens and absent case identifiers produce NaN and trigger complete-case exclusion.
+The source is phase0_5/acquisition/{cancer}/{cancer}_phenotype.txt, using the WES_purity field. The load_phenotype function in phase1a/code/common.py implements loading. Verification status is PARTIAL_ESTIMATOR_PROVENANCE_UNRESOLVED.
+ESTIMATE replacement score
+The replacement covariate is the composite ESTIMATE score, which is used directly and standardized within each refit. Cases with missing scores are removed from the primary case membership, and the refit requires N ≥ 71.
+The source is phase0_5/acquisition/{cancer}/{cancer}_phenotype.txt, using ESTIMATE_ESTIMATEScore. Implementation uses load_phenotype in phase1a/code/common.py and sensitivity_fit in phase1a/code/run_phase1a.py. Verification status is VERIFIED.
+Reconstructed G
+G sums inverse-transformed values across measured transcript rows mapped to a gene, and log₂(G) enters the model. This total is defined by the measured rows, with its absolute full-transcriptome interpretation remaining unverified. Nonfinite transcript input aborts loading. Nonpositive G makes the logarithm and principal-transcript proportion undefined.
+The source is {cancer}_RNAseq_isoform_FPKM_log2_Tumor.txt, using measured transcript rows mapped with GENCODE v34. The accumulate function in phase1a/code/run_phase1a.py calculates G. Verification status is VERIFIED.
+Principal-transcript proportion
+A unique MANE Select annotation defines the principal transcript, with a unique APPRIS principal-1 fallback when MANE is absent. The proportion is P = X_principal/G. Missing or ambiguous assignments are excluded before fitting. Undefined G excludes the gene-case observation, and missing P excludes the case from that gene fit.
+Sources are phase1a/manifests/frozen_principal_transcripts.csv and the transcript matrix. P is the principal transcript's value divided by the sum of measured mapped transcript values. Implementation uses load_annotation in phase1a/code/common.py and accumulate and fit_rows in phase1a/code/run_phase1a.py. Verification status is VERIFIED.
+Literal A
+Literal A is a co-primary representation in which a stored zero becomes 1. An all-zero stored transcript vector gives G equal to the number of measured transcript rows and equal transcript proportions. These observations are retained and flagged under the complete-case numeric rule.
+The source is the transcript matrix, with Y transformed to X = 2^Y. Implementation uses accumulate and fit_rows in phase1a/code/run_phase1a.py. Verification status is VERIFIED.
+Literal B
+Literal B is a co-primary representation in which a stored zero remains 0. It uses the stated inverse without adding a pseudocount. When G = 0, logG and P are undefined and the gene-case observation is excluded.
+The source is the transcript matrix, with X = expm1(Y ln 2) = 2^Y - 1. Implementation uses accumulate and fit_rows in phase1a/code/run_phase1a.py. Verification status is VERIFIED.
+Candidate C
+Candidate C is a sensitivity representation that uses the same principal-transcript definition. Observations with G = 0 are excluded, and the model requires N ≥ 71 and a successful fit.
+The source is the transcript matrix. Candidate C assigns 2^Y when Y > 0 and 0 when Y ≤ 0. Implementation uses accumulate and fit_rows in phase1a/code/run_phase1a.py. Verification status is VERIFIED.
+Published gene RNA RSEM
+Published gene RNA uses log₂ upper-quartile-normalized RSEM values, with the coding-gene upper quartile scaled to 1500. The sensitivity requires finite stored RSEM values among the primary case memberships and N ≥ 71 after filtering.
+The source is {cancer}_RNAseq_gene_RSEM_coding_UQ_1500_log2_Tumor.txt, with versioned ENSG identifiers and stored RSEM values. Implementation is documented in dataset_manifest.csv and sensitivity_fit(mode=rsem) in phase1a/code/run_phase1a.py. Verification status is VERIFIED.
+CNV
+CNV enters the design as the stored gene-level log₂ copy-number ratio. An absent header or gene row, or a nonnumeric value, produces NaN and excludes the gene-case observation.
+The source is {cancer}_WES_CNV_gene_ratio_log2.txt, with the PDAC replacement in phase0_6/repaired/PDAC/. Rows use versioned ENSG identifiers and columns use case IDs. Implementation uses acquisition_path and load_gene_matrix in phase1a/code/common.py and fit_rows in phase1a/code/run_phase1a.py. Verification status is VERIFIED.
+CNV VIF sensitivity
+A finite M1 CNV VIF > 10 triggers refitting without CNV on the original complete cases. Infinite VIF values fall outside this conditional branch. If no genes trigger the rule, the estimate remains missing.
+Sources are phase1a/results/primary_literal_{A,B}_gene_fits.tsv.gz, using cnv_vif. Implementation uses the S6 branch in phase1a/code/run_phase1a.py and fit_nested in phase1a/code/models.py. Verification status is VERIFIED.
+The table below summarizes frozen primary fit records and stored S6 sensitivity outputs. Branch-entry counts follow the finite-VIF > 10 condition in the archived code, and successful-refit counts come from the stored outputs. Per-attempt runtime logs were unavailable. Infinite CNV VIF occurred in zero successful primary fits. This sensitivity addresses the specified CNV diagnostic, with broader collinearity assessment requiring separate checks.
+Cancer
+Inverse
+Infinite VIF
+Finite VIF > 10
+Entered branch
+Successful refits
+BRCA
+A
+0
+0
+0
+0
+CCRCC
+A
+0
+0
+0
+0
+COAD
+A
+0
+0
+0
+0
+GBM
+A
+0
+0
+0
+0
+HNSCC
+A
+0
+1
+1
+1
+LSCC
+A
+0
+0
+0
+0
+LUAD
+A
+0
+0
+0
+0
+OV
+A
+0
+0
+0
+0
+PDAC
+A
+0
+0
+0
+0
+UCEC
+A
+0
+0
+0
+0
+BRCA
+B
+0
+0
+0
+0
+CCRCC
+B
+0
+0
+0
+0
+COAD
+B
+0
+0
+0
+0
+GBM
+B
+0
+0
+0
+0
+HNSCC
+B
+0
+1
+1
+1
+LSCC
+B
+0
+0
+0
+0
+LUAD
+B
+0
+0
+0
+0
+OV
+B
+0
+0
+0
+0
+PDAC
+B
+0
+0
+0
+0
+UCEC
+B
+0
+0
+0
+0
+Primary M0/M1 support
+Each nested M0/M1 pair uses identical cases. Models are fitted separately by cancer and transformation and require N ≥ 71, full rank, and nonzero protein and residual P variation.
+Sources are gene-specific arrays and case memberships with complete numeric protein, logG, P, WES purity and CNV values. Implementation uses fit_rows in phase1a/code/run_phase1a.py and fit_nested in phase1a/code/models.py. Verification status is VERIFIED.
+Jackknife active cases
+Each case contributing to at least one originally successful gene fit defines one deletion replicate. Cases outside this union are inactive, and unaffected genes retain their original values.
+Sources are phase1a/qc/jackknife_diagnostics.csv and the original membership arrays. The n_jackknife field counts the union of case memberships across originally successful genes. The jackknife_mean function in phase1a/code/models.py implements the calculation. Verification status is VERIFIED.
+Jackknife frozen gene pool
+Original successful-gene indices are fixed before deletion. Refits bypass the original N ≥ 71 gate, and the callback rejects keep.size < 5 before numerical validity checks.
+Sources are phase1a/results/primary_literal_{A,B}_gene_fits.tsv.gz, selecting fit_status == OK. Implementation uses the primary and common refit callbacks in phase1a/code/run_phase1a.py. Verification status is VERIFIED.
+Jackknife refit validity and denominator
+Each replicate mean includes the original successful genes after excluding failed affected refits. Standardization failure, design failure, rank deficiency or RSS_M0 ≤ 0 returns None. The affected gene is then omitted from the numerator and denominator. This refit path omits the residual-P tolerance used in the full fit.
+The source is phase1a/qc/jackknife_diagnostics.csv, using min_success, max_success, sum_failures, genes_always_ok and unstable. Implementation uses partial_r2_fast and jackknife_mean in phase1a/code/models.py. Verification status is VERIFIED.
+Jackknife instability flag
+The instability flag is set when >1% of the fixed original genes fail in ≥5% of their affected replicates. Each gene's failure fraction uses the number of deletions affecting that gene as its denominator.
+The source is phase1a/qc/jackknife_diagnostics.csv, using unstable. The jackknife_mean function in phase1a/code/models.py implements the rule. Verification status is VERIFIED.
+A/B common genes
+Within each cancer, the analysis selects genes with finite successful fits under both A and B and uses their original fitted values. Each transformation retains its own original case membership. Case sets may differ between A and B, and eligible gene sets may differ across cancers.
+The source is phase1a/results/common_support_summary.csv, using n_paired, mean_A and mean_B. Implementation uses common_partial and common_jack in phase1a/code/run_phase1a.py. Verification status is VERIFIED.
+Cross-cancer support
+The descriptive file dated 2026-11-16 reports gene-ID intersections across cancers. Effect estimates, models, confidence intervals and pooled summaries for these intersections remain unestimated.
+The source is phase4d/supplementary/gene_support_descriptive_overlap.csv, using n_common_AB, n_union_AB and transformation. Implementation is documented in common_partial in phase1a/code/run_phase1a.py and phase4d/code/audit_sources.py. Verification status is VERIFIED.
+Pearson residual sensitivity
+Cases with absolute Pearson residuals >4 are removed in one pass, without leverage correction. Cases are retained when the rule identifies no outliers. Refitting requires at least 71 remaining cases and numerical validity.
+The source is the primary fitted M0 residuals, with pearson_m0 = resid_M0 / sqrt(RSS_M0 / df_M0). Implementation uses fit_nested in phase1a/code/models.py and the S7 branch in phase1a/code/run_phase1a.py. Verification status is VERIFIED.
+Analytical null reference
+The reference uses the classical conditional nested normal-error model with one added predictor. Values are retained for the same successful-fit set. Calibration under heteroscedasticity and eligibility selection remains unverified.
+Sources are phase1a/results/primary_literal_{A,B}_gene_fits.tsv.gz, with expected_null_partial_r2 = 1/(df_residual_m1+1). The fit_nested function in phase1a/code/models.py calculates the reference. Verification status is VERIFIED.
+Null-excess summary
+Null-excess is the mean of stored partial_r2 - expected_null_partial_r2 over the same successful genes. Negative gene-level values and missing estimates are retained. Null-excess uncertainty remains unestimated, and the reported raw-partial-R² interval applies to the raw estimate.
+The source is phase4c/supplementary/S8_null_expected_and_excess.csv, using mean_null_excess. Implementation uses fit_nested in phase1a/code/models.py and cancer_summary in phase1a/code/run_phase1a.py. Verification status is VERIFIED.
+Supplementary components
+The ordered file map below identifies Supplementary Tables S1-S8 and their components. Supplementary references use SR1-SR10. Sensitivity analysis S8 denotes ovarian-cancer exclusion, and Supplementary Table S8 contains descriptive null-reference summaries.
+ID
+Workbook and worksheet
+Statistical unit
+S1a
+Supplementary tables.xlsxS1a
+Cancer by transformation summary
+S1b
+Supplementary tables.xlsxS1b
+Cross-cancer synthesis by analysis and transformation
+S1c
+Supplementary data.xlsxS1c
+Gene by cancer fit under Literal A
+S1d
+Supplementary data.xlsxS1d
+Gene by cancer fit under Literal B
+S2
+Supplementary tables.xlsxS2
+Nine-cancer synthesis by omitted cancer and transformation
+S3a
+Supplementary tables.xlsxS3a
+Analysis row with explicit analysis_level
+S3b
+Supplementary tables.xlsxS3b
+Cancer by representation and sensitivity comparison
+S3c
+Supplementary tables.xlsxS3c
+Cancer-level summary of paired-gene A/B comparisons
+S4a
+Supplementary tables.xlsxS4a
+Cancer by transformation eligibility summary
+S4b
+Supplementary data.xlsxS4b
+Excluded gene by cancer and transformation
+S5a
+Supplementary tables.xlsxS5a
+Scope by cancer and transformation summary of gene counts
+S5b
+Supplementary tables.xlsxS5b
+Gene with counts of transcript features
+S6a
+Supplementary tables.xlsxS6a
+Gene and principal-protein annotation
+S6b
+Supplementary tables.xlsxS6b
+Annotation metric or gene-category count
+S7a
+Supplementary tables.xlsxS7a
+Structural contrast or supporting summary under Literal A
+S7b
+Supplementary tables.xlsxS7b
+Structural contrast or supporting summary under Literal B
+S8
+Supplementary tables.xlsxS8
+Cancer by transformation descriptive summary
+Historical jackknife diagnostic verification
+The historical audit examined records available before the technical reproduction described below. The source manifest records their hashes and coverage. In models.py, jackknife_mean initializes n_ok to the entire original successful-gene pool and decrements it for failed affected refits. Thus, min_success and max_success are total replicate denominators, including unaffected genes. The genes_always_ok field counts original genes with zero failed refits. The complementary count is available arithmetically, while an independent ID-based count remained UNKNOWN in that audit. The sum_failures field counts gene-by-replicate failures.All 20 aggregate rows were available. Omissions were documented for BRCA/A, BRCA/B, CCRCC/B, COAD/B, GBM/B, HNSCC/A, HNSCC/B, LSCC/A, LSCC/B, LUAD/B, OV/A, OV/B, PDAC/B and UCEC/B. Original records lacked replicate means, exact completed-replicate and omission-replicate counts, omitted-gene identities and realized failure reasons. The n_jackknife field recorded the active-case count. The phase1a run log recorded progress, and the discovered files contained aggregate diagnostics. Consequently, independent SE arithmetic and identity-based omitted-gene counts were unavailable at that stage. Complete replicate records for common-gene sensitivities also remained unavailable.The historical summary retains UNKNOWN for distinct omitted-gene counts and marks omission-containing rows for review. An untriggered instability flag and finite archived SEs alone leave the impact of omissions on interval estimates unresolved. The later reproduction supplies individual records for the primary analyses.
+The accompanying Supplementary tables.xlsx (worksheet Jackknife diagnostics) supplies the original 20-row diagnostics. The table below gives original successful-gene counts, active-case counts and replicate-denominator bounds. Historical UNKNOWN fields describe evidence available before the primary reproduction.
+Cancer/transformation
+Original genes
+Active cases
+Minimum denominator
+Maximum denominator
+BRCA/A
+5988
+109
+5987
+5988
+BRCA/B
+5906
+109
+5905
+5906
+CCRCC/A
+5415
+103
+5415
+5415
+CCRCC/B
+5375
+103
+5374
+5375
+COAD/A
+4010
+95
+4010
+4010
+COAD/B
+3949
+95
+3947
+3949
+GBM/A
+6216
+98
+6216
+6216
+GBM/B
+6171
+98
+6170
+6171
+HNSCC/A
+5710
+107
+5709
+5710
+HNSCC/B
+5659
+107
+5658
+5659
+LSCC/A
+6577
+107
+6576
+6577
+LSCC/B
+6528
+107
+6526
+6528
+LUAD/A
+6263
+108
+6263
+6263
+LUAD/B
+6224
+108
+6223
+6224
+OV/A
+4317
+78
+4316
+4317
+OV/B
+4230
+78
+4228
+4230
+PDAC/A
+5282
+105
+5282
+5282
+PDAC/B
+5246
+105
+5244
+5246
+UCEC/A
+5549
+86
+5549
+5549
+UCEC/B
+5498
+86
+5495
+5498
+Supplementary references
+Cohort-source studies provide disease-specific background for CCRCC [SR1], UCEC [SR2], GBM [SR3], HNSCC [SR4], PDAC [SR5], LSCC [SR6], BRCA [SR7], COAD [SR8], OV [SR9] and LUAD [SR10]. Exact input releases and case subsets are documented in the project manifests.
+SR1. Clark DJ, Dhanasekaran SM, Petralia F, et al. Integrated Proteogenomic Characterization of Clear Cell Renal Cell Carcinoma. Cell. 2019;179(4):964-983.e31. https://doi.org/10.1016/j.cell.2019.10.007
+SR2. Dou Y, Kawaler EA, Cui Zhou D, et al. Proteogenomic Characterization of Endometrial Carcinoma. Cell. 2020;180(4):729-748.e26. https://doi.org/10.1016/j.cell.2020.01.026
+SR3. Wang LB, Karpova A, Gritsenko MA, et al. Proteogenomic and metabolomic characterization of human glioblastoma. Cancer Cell. 2021;39(4):509-528.e20. https://doi.org/10.1016/j.ccell.2021.01.006
+SR4. Huang C, Chen L, Savage SR, et al. Proteogenomic insights into the biology and treatment of HPV-negative head and neck squamous cell carcinoma. Cancer Cell. 2021;39(3):361-379.e16. https://doi.org/10.1016/j.ccell.2020.12.007
+SR5. Cao L, Huang C, Cui Zhou D, et al. Proteogenomic characterization of pancreatic ductal adenocarcinoma. Cell. 2021;184(19):5031-5052.e26. https://doi.org/10.1016/j.cell.2021.08.023
+SR6. Satpathy S, Krug K, Jean Beltran PM, et al. A proteogenomic portrait of lung squamous cell carcinoma. Cell. 2021;184(16):4348-4371.e40. https://doi.org/10.1016/j.cell.2021.07.016
+SR7. Mertins P, Mani DR, Ruggles KV, et al. Proteogenomics connects somatic mutations to signalling in breast cancer. Nature. 2016;534(7605):55-62. https://doi.org/10.1038/nature18003
+SR8. Zhang B, Wang J, Wang X, et al. Proteogenomic characterization of human colon and rectal cancer. Nature. 2014;513(7518):382-387. https://doi.org/10.1038/nature13438
+SR9. Zhang H, Liu T, Zhang Z, et al. Integrated Proteogenomic Characterization of Human High-Grade Serous Ovarian Cancer. Cell. 2016;166(3):755-765. https://doi.org/10.1016/j.cell.2016.05.069
+SR10. Gillette MA, Satpathy S, Cao S, et al. Proteogenomic Characterization Reveals Therapeutic Vulnerabilities in Lung Adenocarcinoma. Cell. 2020;182(1):200-225.e35. https://doi.org/10.1016/j.cell.2020.06.013
+Technical reproduction of primary jackknife uncertainty
+A technical reproduction used byte-verified original inputs, the frozen principal-transcript mapping, original case memberships and unchanged Phase 1A model functions. Python 3.11.15, NumPy 2.4.6 and SciPy 1.17.1 used Accelerate BLAS with one numerical thread. All 20 primary cancer-transformation combinations reproduced the original successful-gene pools and full-data fitted values. All 1,992 active-case deletions were saved individually, together with every failed refit. The preceding historical audit and its UNKNOWN fields describe records available before this reproduction.
+The reproduction retained 103 failed gene-by-replicate refits across 14 combinations, with denominator changes matching the historical diagnostics. Cancer-level SEs and confidence bounds agreed within the frozen tolerance of 1e-10 + 1e-8 times the absolute historical value. Both primary REML/Hartung-Knapp syntheses also met this tolerance. These checks verify numerical agreement with the frozen jackknife implementation, including its historical fast-refit validity checks and replicate denominators. Separate assessment is needed for interval calibration under departures from model assumptions, alternative refit rules, different gene-eligibility definitions and external generalizability.
+The Supplementary tables.xlsx (worksheet Jackknife summary) file reports active-case, replicate, omission and distinct failed-gene counts. Individual records are supplied in Supplementary tables.xlsx (worksheet Jackknife replicates) and Supplementary tables.xlsx (worksheet Failed refits). High-precision comparisons appear in Supplementary tables.xlsx (worksheet Jackknife comparison) and Supplementary tables.xlsx (worksheet REML reproduction). These diagnostics accompany the revised manuscript, while v1.0.0 retains its historical content. The reproduction covered the primary analyses. Common-gene sensitivity jackknives require separate reproduction.
+
+Supplementary figures
+CI denotes confidence interval and REML denotes restricted maximum likelihood. CLR denotes centered log-ratio, VIF denotes variance-inflation factor and OV denotes ovarian cancer. NA and blank numeric fields indicate unavailable, unestimated or inapplicable quantities, as specified by the field definition. Zero retains its numeric meaning.
+Supplementary Figure S1
+
+Supplementary Figure S1. Secondary comparison of predicted protein annotations. Panel A defines gene-level structural classes. S2 denotes different predicted principal-versus-alternative protein sequences with a supported difference in the audited Pfam, signal-peptide or transmembrane annotations. S1 denotes different predicted sequences without a supported difference in those assessed annotations. The regression outcome is primary partial R² for a successful gene-cancer fit. Panel B shows adjusted S2-minus-S1 differences of 0.004644 (95% CI 0.003269 to 0.006019) for Literal A and 0.004697 (0.003346 to 0.006048) for Literal B. Intervals are gene-cluster-robust 95% confidence intervals. The reference line marks the study-defined 0.005 benchmark. Both point estimates fall below it and both intervals extend above it. Protein functional loss requires experimental evidence.
+
+Supplementary Figure S2
+
+Supplementary Figure S2. Full-range empirical cumulative distributions of primary gene-level partial R². The x-axis spans partial R² from 0 to 1, and the y-axis is the empirical cumulative fraction of successful gene fits. Separate displays show Literal A and Literal B, with cancer-specific curves using the colors in Figure 3. All successful primary fits are included. The curves describe gene-fit distributions, and shared cases and repeated genes across cancers can induce dependence among fits. No uncertainty intervals are attached to these descriptive curves.
+
+Supplementary Figure S3
+
+Supplementary Figure S3. Stored sensitivity estimates by statistical unit. Panel A shows cancer-specific means across successful gene fits for the stored measurement sensitivities. Each symbol represents one cancer-sensitivity-transformation row. Deterministic vertical offsets separate cancer cohorts within each sensitivity. Blue circles denote Literal A, red circles Literal B, and grey triangles Candidate C, a sensitivity representation. S4 CLR retains the status NOT_RUN_UNDERDEFINED and has no plotted estimate. S6 rows without a successful triggered fit have missing estimates. Cancer-level sensitivity confidence intervals were unestimated. Panel B shows the stored cross-cancer pooled estimates for sensitivity analysis S8 (exclusion of ovarian cancer), separately for Literal A and B. Bars show the stored 95% Hartung-Knapp confidence intervals based on nine cancer means. Supplementary Table S8 contains null-expected and null-excess summaries. The dashed 0.02 line marks the study-defined benchmark for the frozen raw-partial-R² primary estimand. Clinical utility and calibration for individual measurement sensitivities require separate evaluation.
+
+Supplementary table legends
+Supplementary tables.xlsx contains the summary and annotation worksheets. Supplementary data.xlsx contains the complete gene-fit and exclusion records. The Contents worksheet in each workbook identifies its component tables and original source files.
+Supplementary Table S1. Primary cancer-level summaries, heterogeneity and complete gene-fit archives. S1a contains cancer-transformation summaries under Literal A and B, with means across successful eligible gene fits and 95% delete-one-case jackknife confidence intervals. Gene fits require at least 71 complete cases. S1b contains cross-cancer syntheses indexed by analysis and transformation, including the primary ten-cancer analysis, within-cancer common-gene sensitivity and nine-cancer ovarian-exclusion sensitivity. It retains REML estimates, 95% Hartung-Knapp confidence intervals, prediction intervals and heterogeneity fields. S1c and S1d contain gene-cancer fit records under Literal A and B, respectively. Failed or unavailable quantities retain their original missing fields and status codes. The study-defined raw-partial-R² benchmark is 0.02.
+Supplementary Table S2. Leave-one-cancer-out sensitivity syntheses. Each row identifies the analysis, transformation and omitted cancer and pools the remaining nine cancer-level means under Literal A or B. Stored ci_low and ci_high are 95% Hartung-Knapp confidence limits. Blank or NA interval fields indicate unestimated or unavailable uncertainty, as defined in the accompanying data dictionary. The study-defined raw-partial-R² benchmark is 0.02.
+Supplementary Table S3. Measurement sensitivities and A/B comparisons. S3a specifies the analysis_level of each sensitivity row. Cancer-level rows summarize successful gene fits by cancer and representation. Rows for sensitivity analysis S8 pool nine cancer means after ovarian-cancer exclusion, with n_cancers = 9 and n_genes = NA. Their stored intervals are 95% Hartung-Knapp confidence intervals. Other sensitivity interval fields retain NA when uncertainty was unestimated. S3b compares primary and measurement-sensitivity means by cancer and representation. Gene eligibility or case support may differ between these analyses. Each S3c row summarizes paired-gene Literal A/B comparisons within one cancer, including paired counts, correlations and differences. Each inverse retains its original gene-specific case membership. Candidate C is a sensitivity representation. CLR retains NOT_RUN_UNDERDEFINED, and no-trigger VIF rows retain NO_TRIGGERED_GENES and missing effects. The 0.02 reference applies to the frozen raw-partial-R² primary estimand.
+Supplementary Table S4. Primary eligibility summaries and exclusions. S4a contains cancer-transformation count summaries for Literal A and B. Each S4b row records an excluded gene-cancer-transformation combination, its exclusion reason and complete-case count. The minimum primary complete-case count is 71. These eligibility records have no interval estimates. Missing or unavailable fields retain their source representation.
+Supplementary Table S5. Reference transcript annotations and coverage. S5a contains descriptive gene-count summaries by scope, cancer and transformation, including the candidate universe, successful primary fits and within-cancer A/B intersections. S5b contains one gene-level record with counts of measured transcripts and alternative-transcript features. GENCODE v34 annotations are shared by Literal A and B. Count summaries have no inferential intervals. Missing annotation fields represent unavailable annotations, with interpretation determined by the corresponding field definition.
+Supplementary Table S6. Secondary structural annotation coverage and classification counts. S6a contains gene-level principal-protein annotations. S6b contains annotation metrics and gene-category counts across the candidate universe, shared by both transformations. S2 requires a different predicted protein sequence with a supported Pfam, signal-peptide or transmembrane annotation difference. S1 requires a different sequence without a supported difference in those assessed features. S0 denotes identical compared sequences, and ANNOTATION_UNRESOLVED denotes unresolved classification. These descriptive counts have no confidence intervals. Missing expected or match fields are unavailable comparison quantities, and missing feature annotations leave that feature unresolved.
+Supplementary Table S7. Secondary structural regression outputs for Literal A and B. S7a and S7b contain contrasts and supporting summaries under the corresponding inverse. The regression outcome is primary partial R² for a successful gene-cancer fit, with clustering by gene. The adjusted S2-minus-S1 contrast and applicable regression rows retain gene-cluster-robust standard errors and 95% confidence intervals. The cluster_bootstrap_interval row reports its stored gene-cluster bootstrap interval. Other supporting rows may contain point estimates with unestimated intervals. Rows identify analysis-specific exclusions where applicable, and stored n_rows and n_genes fields retain their original values. Blank standard errors, intervals or support fields indicate unavailable or unestimated quantities. The study-defined secondary benchmark is 0.005.
+Supplementary Table S8. Descriptive null-expected and null-excess partial R² summaries. Each row is a cancer-transformation summary over the same successful primary gene fits under Literal A or B. Null-excess is raw partial R² minus its model-based null expectation, with negative values retained. Additional uncertainty and a pooled null-excess synthesis were unestimated. Missing quantities retain their source representation. Primary inference uses raw partial R² and the study-defined 0.02 benchmark. This table is distinct from sensitivity analysis S8, which excludes ovarian cancer.
+Revised reporting files accompany the manuscript and await a future public archive version.

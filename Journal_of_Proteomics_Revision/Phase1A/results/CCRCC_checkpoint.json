@@ -1,0 +1,18 @@
+{
+  "cancer": "CCRCC",
+  "fingerprint": "2de08c4f74c17632ffa7f146b0520b2c6345a8cf643ff28b9b3c0627347d9193",
+  "payload_hashes": {
+    "results/CCRCC_estimates.tsv.gz": "6bd33729c2500cc302d4126dbe19e520e0466c229f1ba92b894b7307a76fd5a7",
+    "results/CCRCC_replicates.tsv.gz": "d21a09d5b13575000eba8f999c73b9bba486492f77e8a5cbb65295e69ef7e36e",
+    "results/CCRCC_failures.tsv.gz": "b1956056f8be61d353c31b8fa84ecc178419582bdf4c4b7191933f3e4400a27a",
+    "results/CCRCC_validation.tsv.gz": "41bf46edc014d37b6add55f848f36fbf88295773ae903df8ee63a5e185bb9abd",
+    "results/CCRCC_matched.tsv.gz": "5338ffd3dbb1a09d270060266bb64228813fa854a6c1425c8ff212dc3f628d8b",
+    "results/CCRCC_genes.tsv.gz": "bfe69f6c836fde81b36cb17f93c03245e9b15a42bc0f7cee4a7af1f0fc8f268f",
+    "results/CCRCC_selection.tsv.gz": "1fd153a3eb4801405d418af7658a76988294af926e8772d9da26272a1e917bdc",
+    "results/CCRCC_contrasts.tsv.gz": "a85eb4f8e88978ff8fc6686cc4bdbac4d7b2fbd5d2c2dedc080d5addd299c1f7",
+    "results/CCRCC_methods.tsv.gz": "a8a7c4321488f8ee663a27bf2418d1914f9a856fda1cbbf14dc946ea868efb73"
+  },
+  "elapsed_seconds": 39.2835419178009,
+  "peak_rss_bytes": 1229488128,
+  "S3_genes": 3126
+}

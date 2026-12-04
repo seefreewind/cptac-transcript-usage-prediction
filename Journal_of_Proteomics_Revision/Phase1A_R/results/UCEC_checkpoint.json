@@ -1,0 +1,15 @@
+{
+  "fingerprint": "20a2110363d95066217f18f2a27f3b899e7353601884410f5e01d7342cec4d55",
+  "payload_hashes": {
+    "results/UCEC_genes.tsv.gz": "8060c4dede7b40d2f252bf37939fc1b2c186892377f3417df6632fcfa2287757",
+    "results/UCEC_estimates.tsv.gz": "86cdbd266e16485e561deebbbbf3d330298311036120642b1b64aae71563e383",
+    "results/UCEC_diagnostics.tsv.gz": "f21e12dc59108ce2e3c691b24f849d9427e590e43c4137489b3d9b99997ede57",
+    "results/UCEC_excluded_audit.tsv.gz": "8480b3880d54ec825a8459701d0b6d754f5c256a1f0fefdcec3132a5d1fc9201",
+    "results/UCEC_validation.tsv.gz": "cac99dc8216dcb70b55b4153234a62a83b013a69e6f6fea858c2e7a85c3cee2b",
+    "results/UCEC_case_support.tsv.gz": "650204567dd649dd692119715ff013f32f54d696f91668cbf3585d5915497c47",
+    "results/UCEC_failures.tsv.gz": "87872f6ec09f23eedab170fa112b2f9ed1bcc08dcd731e9efcf7aadc40652973",
+    "results/UCEC_concentration.tsv.gz": "8cf81c2426906fb90756ba9c7cc76298888d5bb006fdc253c10496ac8c7d0ea9",
+    "results/UCEC_replicates.npz": "241369783d1046090df787dbc931a8661c904ba99074b1555a1d18a95b8ebda8"
+  },
+  "case_count": 95
+}

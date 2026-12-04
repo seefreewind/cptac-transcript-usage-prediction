@@ -1,0 +1,44 @@
+{
+  "estimand": "S2_DS3116",
+  "label": "POST_HOC_NUMERICAL_STABILITY_SENSITIVITY",
+  "n_genes": 3116,
+  "original_S2_n": 3126,
+  "excluded": [
+    "ENSG00000100147.13",
+    "ENSG00000102931.8",
+    "ENSG00000119681.12",
+    "ENSG00000134202.11",
+    "ENSG00000134755.17",
+    "ENSG00000136937.13",
+    "ENSG00000152229.18",
+    "ENSG00000157379.14",
+    "ENSG00000170004.17",
+    "ENSG00000247596.9"
+  ],
+  "membership_sha256": "b8f5c7505d333820f37b3cbcc8a1d2310a082077e0baff2514df49dae0a03206",
+  "canonical_gene_list_sha256": "a18942db86d91d3e4f14445e62c0e17dbba03a297b09ed942e6a15c41f09a213",
+  "freeze_stage": "Before any Phase1A_R effect-summary recomputation",
+  "selection_inputs": [
+    "Original S2 membership",
+    "Full fit status",
+    "Predictor-only deletion stability flag",
+    "Unified full deletion failure count"
+  ],
+  "selection_excludes": [
+    "partial R2 magnitude",
+    "p value",
+    "effect direction",
+    "null-excess"
+  ],
+  "rule": "Intersection of numerical full-fit and all-deletion success across all20 combinations; no recursive pruning",
+  "denominator": 3116,
+  "jackknife": "All3116 refitted for every active case deletion, including unchanged support",
+  "null_reference": "1/(actual_n-rank_M1+1)",
+  "CI": "t(N_active_cases-1), delete-one-case Jackknife",
+  "meta": "10-cancer REML; original Hartung-Knapp t9 CI; t8 PI",
+  "shared_case": "Separately labeled common-case sensitivity with same3116; no further removal",
+  "selection_uncertainty_accounted": false,
+  "manuscript_changes": false,
+  "archive_update": false,
+  "date": "2026-11-28"
+}

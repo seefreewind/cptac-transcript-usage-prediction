@@ -1,0 +1,11 @@
+{
+  "fingerprint": "30dd8230089b19f4e1e91f0bff5e63ec27b85b9c78fdb73363ef70fba3859951",
+  "table_sha256": "93c734c5f5143fb769471c5172b267e0310d8a6ee368506770d77e09456d83d6",
+  "null_sha256": "f664d298fed9370c452ac13c434c8b3d7586438a9a5dc5e85e8250e3fa01fb6d",
+  "scenario": "B_RNA",
+  "first": 250,
+  "last": 299,
+  "outer_completed": 50,
+  "inner_per_outer": 1999,
+  "block_seconds": 3.6900789737701416
+}

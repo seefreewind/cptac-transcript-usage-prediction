@@ -1,0 +1,24 @@
+{
+  "fingerprint": "c743717b2b3270fafba91b3d4476e68fa3ac8a8430add66ab5f2db4340ea792a",
+  "sha256": "885e15a47e5b0231416dc912c8ef6f4068f910acd0c6031aff83d4ec5ac838a4",
+  "input_hashes": [
+    {
+      "cancer": "OV",
+      "layer": "rna_isoform",
+      "path": "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/OV/OV_RNAseq_isoform_FPKM_log2_Tumor.txt",
+      "sha256_before": "877599747e04fe39f70507c9800c7871e894c3310f5c6715f606a797246bf173"
+    },
+    {
+      "cancer": "OV",
+      "layer": "cnv",
+      "path": "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/OV/OV_WES_CNV_gene_ratio_log2.txt",
+      "sha256_before": "adec8b57ec6f860b419e76b53d0d23027ead3da56a9edcb061ab971799415b22"
+    },
+    {
+      "cancer": "OV",
+      "layer": "phenotype",
+      "path": "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/OV/OV_phenotype.txt",
+      "sha256_before": "58c75e054cb98a551e6a06e21784eb70f428da14779ace530c5549bef9352e8b"
+    }
+  ]
+}

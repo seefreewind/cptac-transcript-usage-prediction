@@ -1,0 +1,13 @@
+gate	status	evidence
+HISTORICAL_PROTECTION	PASS	2634 protected files matched before and after; original Phase0/Phase1A SHA256 verified
+EXACT_3116_RECOVERY	PASS	Independent original full-fit intersection minus failure records equals all20 stability-flag intersection
+MEMBERSHIP_FROZEN_BEFORE_EFFECT_SUMMARIES	PASS	b8f5c7505d333820f37b3cbcc8a1d2310a082077e0baff2514df49dae0a03206
+ORIGINAL_S2_PRESERVED	PASS	S2 remains3126; original B fixed-target NA retained; no six-cancer substitute
+EXCLUDED_TEN_AUDITED	PASS	200 gene/cancer/representation rows; exact10 historical failures reproduced by scalar fits
+ALL20_FIXED_DENOMINATOR	PASS	3116 refits per active case deletion; no additional gene removal
+ACTUAL_DF_REFERENCE_AND_NEGATIVES	PASS	Saved per-gene matrices independently checked against exact case support; negative excess retained
+AB_CASE_SUPPORT_SEPARATED	PASS	88 of31160 original gene/cancer supports differ; independent common-case refits
+NUMERICAL_CROSSCHECK	PASS	1080 scalar/batch checks; max difference 8.039142268545518e-15
+SELECTION_UNCERTAINTY	LIMITATION	Inference conditional on post-hoc stability membership; selection uncertainty not included
+SCOPE_LIMITS	PASS	No manuscript/archive update, simulation, CV, enrichment, recursive removal or automatic Phase1B
+FINAL_DECISION	READY_FOR_PHASE1B_REVIEW	Numerical repair is reviewable; conditional secondary sensitivity only

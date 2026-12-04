@@ -1,0 +1,9 @@
+gate	status	evidence	final_decision	execution_authorized
+G1	PASS	514 historical hashes before/after; membership/canonical/configuration/predictor hashes unchanged	READY_FOR_PHASE1B0_CONFIRMATORY_REVIEW	False
+G2	PASS_NEW_KERNEL_ONLY	Three fixed-input discrepancies adjudicated; historical QR and ordinary SVD not accepted as universal references	READY_FOR_PHASE1B0_CONFIRMATORY_REVIEW	False
+G3	PASS_FIXED_INPUT	MP50/100 and independent MP100 QR/LU converge; input-rounding sensitivity remains	READY_FOR_PHASE1B0_CONFIRMATORY_REVIEW	False
+G4	PASS_PREDICTORS_ONLY	62320 full designs; 6186123 informative deletions; zero near-boundary/failures; real outcomes untested	READY_FOR_PHASE1B0_CONFIRMATORY_REVIEW	False
+G5	PASS_NUMERICAL_IMPLEMENTATION	273 production full/deletion checks; max error 2.45492e-18; not a statistical bootstrap qualification	READY_FOR_PHASE1B0_CONFIRMATORY_REVIEW	False
+G6	CANDIDATE_ONLY	Historical development failures preserved; one new Version2 confirmation is justified, no current statistical qualification	READY_FOR_PHASE1B0_CONFIRMATORY_REVIEW	False
+G7	FEASIBLE_26_CELL_PLAN_ONLY	Fixed N2000 B1999; original26 cells within4h planning budget; full260-cell3116-gene extension outside budget	READY_FOR_PHASE1B0_CONFIRMATORY_REVIEW	False
+G8	CONTINUE_CONDITIONALLY	Finite-sample sensitivity value; keep analytic null-excess descriptive; review confirmation before execution	READY_FOR_PHASE1B0_CONFIRMATORY_REVIEW	False

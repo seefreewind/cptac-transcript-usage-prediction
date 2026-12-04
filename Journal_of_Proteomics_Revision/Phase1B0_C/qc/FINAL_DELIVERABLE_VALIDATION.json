@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "required_deliverables": 12,
+  "extra_pre_execution_validation": true,
+  "outer_results_reconstructed": 52000,
+  "protected_assets": 657,
+  "full_target_simulation": false,
+  "real_outcome_bootstrap": false,
+  "decision": "CONFIRMATORY_PASS_LIMITED_SCOPE"
+}

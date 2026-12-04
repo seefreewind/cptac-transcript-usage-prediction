@@ -1,0 +1,9 @@
+gate	status	evidence	final_decision
+G1_HISTORY	PASS	657 protected hashes before/after;3116 membership and canonical hashes unchanged	CONFIRMATORY_PASS_LIMITED_SCOPE
+G2_PROTOCOL	PASS	frozen13 order/seeds, N2000 B1999 G12 gates and masks unchanged; authorization override only	CONFIRMATORY_PASS_LIMITED_SCOPE
+G3_NUMERICAL_KERNEL	PASS	273 high-precision preflight checks; formal failure records=0	CONFIRMATORY_PASS_LIMITED_SCOPE
+G4_COMPLETENESS	PASS	26/26 cells completed	CONFIRMATORY_PASS_LIMITED_SCOPE
+G5_CONFIRMATION	PASS	26 pass;0 completed-cell fail; no stage pooling	CONFIRMATORY_PASS_LIMITED_SCOPE
+G6_RESOURCES	PASS	formal wall=3743.429s;peak=143900672bytes	CONFIRMATORY_PASS_LIMITED_SCOPE
+G7_FULL_TARGET	NOT_ESTABLISHED	no3116-gene20-combination aggregate statistical calibration	CONFIRMATORY_PASS_LIMITED_SCOPE
+G8_NEXT_AUTHORIZATION	FALSE	no Phase1B1,full target,real bootstrap,CV,manuscript,archive authorization	CONFIRMATORY_PASS_LIMITED_SCOPE

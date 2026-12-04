@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "batches": 100,
+  "exact_train_test_disjoint": true,
+  "model_prediction_masks_identical": true,
+  "common_AB_masks_identical": true
+}

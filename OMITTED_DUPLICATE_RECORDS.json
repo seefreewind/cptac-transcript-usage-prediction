@@ -1,0 +1,2402 @@
+[
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/BRCA_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._BRCA_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/CCRCC_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._CCRCC_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/COAD_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._COAD_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/GBM_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._GBM_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/HNSCC_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._HNSCC_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LSCC_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LSCC_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._LUAD_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/OV_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._OV_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/PDAC_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._PDAC_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R00_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R00_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R00_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R01_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R01_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R01_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R02_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R02_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R02_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R03_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R03_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R03_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R04_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R04_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R04_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R05_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R05_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R05_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R06_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R06_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R06_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R07_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R07_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R07_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R08_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R08_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R08_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R09_eligibility.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R09_failures.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  },
+  {
+    "path": "Journal_of_Proteomics_Revision/Phase2A/results/._UCEC_R09_genes.tsv.gz",
+    "reason": "Duplicate of complete CV_GENE_LEVEL_RESULTS, TRAINING_ELIGIBILITY or CV_FAILURE_RECORDS aggregate; canonical complete aggregates retained."
+  }
+]

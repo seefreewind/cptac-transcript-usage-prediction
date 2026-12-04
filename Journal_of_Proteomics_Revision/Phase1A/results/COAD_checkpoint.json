@@ -1,0 +1,18 @@
+{
+  "cancer": "COAD",
+  "fingerprint": "2de08c4f74c17632ffa7f146b0520b2c6345a8cf643ff28b9b3c0627347d9193",
+  "payload_hashes": {
+    "results/COAD_estimates.tsv.gz": "46378d04d8e78fad4a9cc4ce41c34728ad7edb7a4e5154a15acef8831b63f8ed",
+    "results/COAD_replicates.tsv.gz": "f9befb84693e0c14137a4b1da4219850cf93de115d367334fc8aa5552a3163d0",
+    "results/COAD_failures.tsv.gz": "57a965a8960dc7ae346cb1e6ced812cd857397b1207e7a25741ae68a94989f3e",
+    "results/COAD_validation.tsv.gz": "1a4f88cbd78d5e6624da9d695f82b2ee7e4c31227a9926ac54376b0064bc9f19",
+    "results/COAD_matched.tsv.gz": "b3c99272d3fe3a8ebccf042cf20360ef2f08eeeb6e1936b3cbe6e7c6f31e19e6",
+    "results/COAD_genes.tsv.gz": "27ec600cbc93f09387d6484e212ed16f519f24cd6f166843b1e39e3a85eb3b7f",
+    "results/COAD_selection.tsv.gz": "2ff0d1cc673e633f6722c0d6d1e59c2af6f5f69c0ef5631b7ac84a2d03658e52",
+    "results/COAD_contrasts.tsv.gz": "3e2ca1c1ef3decda3b2717c7edfaea52244a2b59ff429f0a0b440ad04c088233",
+    "results/COAD_methods.tsv.gz": "cf9dc2f3b6222750caf9256b6bbb05e517bfd8751c260c841ea4273db450d05b"
+  },
+  "elapsed_seconds": 30.454209089279175,
+  "peak_rss_bytes": 1313931264,
+  "S3_genes": 3126
+}

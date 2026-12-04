@@ -1,0 +1,18 @@
+{
+  "split_sha256": "d0a34dacb6ea7f4bad6f54aac6cbd7449f5c508b7bdf6d13c7ecfcac7f6e0af0",
+  "total_cases": 1027,
+  "folds": {
+    "BRCA": "5094d90af5d9c185261d1b962f70ae98d936d535be8a3246695dc6d5c42d9dd8",
+    "CCRCC": "87edddc0084d50088687ed8078bc8b888c7946180cca8e705e640fdc99462386",
+    "COAD": "8cde7f4ce44764b1c71c91fc3cace60567cb2eeeb785ea078bccfcb68509d21c",
+    "GBM": "e0634158a9fc2cb02dfcd97e5db1f79983d7e082f1d51d45908a81b79ac4bdc1",
+    "HNSCC": "3fbc71fd4430242e89b073c10fef6480d1c3d4becbc9d95682626d5ea9e29e2f",
+    "LSCC": "fe5b4f4d501d86be549ca960a5957c9fa79b48cfd8d5913f33834a8b89f2616e",
+    "LUAD": "8bf366a3dd5f353d413fc084d56e9903b2564247334b5e431bb655adffa53c75",
+    "OV": "840c56124194e70c5f58a5db67086ff319c7c97446e7f43894fdbd0e8a48bdf5",
+    "PDAC": "4e9fff4a9cf69a176686fa8f7e4d87082869713dc1038f0e02a7b25ff6130521",
+    "UCEC": "b418805549ee1d188e217d152e0ed41cd28e6388bfa32206423ff68fe90d5cde"
+  },
+  "matrix_manifest_sha256": "d9f1edcd2663ba382448695e5ab276300f1b03368424a41c2938111b62b8370d",
+  "no_prediction_results_read": true
+}

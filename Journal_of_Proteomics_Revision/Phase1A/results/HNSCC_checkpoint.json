@@ -1,0 +1,18 @@
+{
+  "cancer": "HNSCC",
+  "fingerprint": "2de08c4f74c17632ffa7f146b0520b2c6345a8cf643ff28b9b3c0627347d9193",
+  "payload_hashes": {
+    "results/HNSCC_estimates.tsv.gz": "327598c1d7c439c7e04ca9362165c44c5f4177d584496dbabde6778573443ef0",
+    "results/HNSCC_replicates.tsv.gz": "75c42956fa7e9152414a954cdb39db7719d8ab9e56b27e5f66d0bc2efc23a913",
+    "results/HNSCC_failures.tsv.gz": "e294fed5dac1e778ef3c1b1e7c5eeb3376959942072a1534fc63a6e3dd64a017",
+    "results/HNSCC_validation.tsv.gz": "1f84db90cf12a065929625d8707e6dfc0d544d8c0ebced61547994e2f6158c58",
+    "results/HNSCC_matched.tsv.gz": "b37a09800b48a997e5186da318ddfe186327143c4e06209e53fea3871a2a0902",
+    "results/HNSCC_genes.tsv.gz": "fa19c9a446c425716f4c51273cc17da5902d91bcc7b5d4e1d2c9cc751c1f6c30",
+    "results/HNSCC_selection.tsv.gz": "88e4bb251383794069be9be7a6c986030ee615fcbc59996d5b3c8735d9263ee8",
+    "results/HNSCC_contrasts.tsv.gz": "2ff10c96363e3893f78c3bb0bad79458984a79d8abc2368cae22070c17974195",
+    "results/HNSCC_methods.tsv.gz": "a19d97b9cfd1e29b26393649cf436f85b0c0e94c82a0b2a2f6fafd5ec378dade"
+  },
+  "elapsed_seconds": 55.57228112220764,
+  "peak_rss_bytes": 1348091904,
+  "S3_genes": 3126
+}

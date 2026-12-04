@@ -1,0 +1,11 @@
+{
+  "fingerprint": "30dd8230089b19f4e1e91f0bff5e63ec27b85b9c78fdb73363ef70fba3859951",
+  "table_sha256": "7b5eb5356252d5fdce218bbcd342952f5ac48da27d83531224743c9ab89702a9",
+  "null_sha256": "d90dfbb0fdd5891c6ccfaeae9435c447f45bd5b6d95cc40215fac15008d671df",
+  "scenario": "F_high_leverage",
+  "first": 1350,
+  "last": 1399,
+  "outer_completed": 50,
+  "inner_per_outer": 1999,
+  "block_seconds": 6.84192419052124
+}

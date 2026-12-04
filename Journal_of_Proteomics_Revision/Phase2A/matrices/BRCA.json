@@ -1,0 +1,11 @@
+{
+  "sha256": "e4a8c6689322c2a8b0c9b4d85d159dd3dcf71fd85253fb2fdf45bd6e4da4f6ae",
+  "cases": 121,
+  "genes": 10795,
+  "sources": {
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_6/repaired/BRCA/BRCA_RNAseq_isoform_FPKM_log2_Tumor.txt": "c9e071a8b393e75832673b3fd4d3a1754c4a7d25ac2ac0104c2e03f832f43ca9",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/BRCA/BRCA_proteomics_gene_abundance_log2_reference_intensity_normalized_Tumor.txt": "e584331bc77a440af50692c7874b736b3d135d01d96ce95d66af18cc64009b21",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/BRCA/BRCA_WES_CNV_gene_ratio_log2.txt": "54e23edafc90c7b7e07f6cc4fae55201a6b76fbf478ee23ade7a60e56e981ddf",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/BRCA/BRCA_phenotype.txt": "7f9fa329e1352695ea898de6caecde43dfb45445c63911d9b649747517dd1091"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "sha256": "c10442e92690ae12046664ad963e4aa75d5c4361c2cd4329657bc3b033f5038c",
+  "cases": 103,
+  "genes": 10795,
+  "sources": {
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/CCRCC/CCRCC_RNAseq_isoform_FPKM_log2_Tumor.txt": "3c60df5bcb21d10870eab68b4ff7427781d1f125e049a3e9a113d6de5e116aa8",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/CCRCC/CCRCC_proteomics_gene_abundance_log2_reference_intensity_normalized_Tumor.txt": "090077c25f0eeb59b737912f39dec98901db949e1f143bbc481d5cd731550f60",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/CCRCC/CCRCC_WES_CNV_gene_ratio_log2.txt": "d3cbff3ca5b96aab4f0cd82cd86275ace0ea73735d35a04fd0507e361c826bf7",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/CCRCC/CCRCC_phenotype.txt": "929ce841da91caf2a03a58b1561929648f4be50b8b081f7182e2ad95ee936d0a"
+  }
+}

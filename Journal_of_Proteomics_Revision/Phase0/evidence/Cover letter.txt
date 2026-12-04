@@ -1,0 +1,15 @@
+18 November 2026
+Dear Editors,
+Please consider our manuscript, "Cancer-Specific Heterogeneity in the Incremental Explanatory Value of Transcript Usage for Protein Abundance," for publication as an Original Research article in Molecular & Cellular Proteomics.
+Conventional gene-level protein measurements often combine evidence shared among protein isoforms. Transcript composition may provide explanatory information beyond gene-level RNA abundance. We quantified this contribution in 1,027 case-level matched tumors across ten Clinical Proteomic Tumor Analysis Consortium (CPTAC) cancer cohorts. Within each cancer, gene-specific nested models added a prespecified principal-transcript proportion after adjustment for reconstructed gene-level RNA expression, tumor purity and copy-number variation.
+Principal-transcript identity was fixed from reference annotations before protein fitting. Conditional partial R² quantified the proportional reduction in reduced-model residual sum of squares. We retained two co-primary inverse transformations to assess sensitivity to the unresolved transcript-expression scale. Both transformations used the same underlying observations. We synthesized cancer-level means using restricted maximum likelihood and Hartung-Knapp inference, reporting confidence intervals, prediction intervals and heterogeneity estimates.
+Pooled mean partial R² was 0.0248 for Literal A and 0.0240 for Literal B. Both 95% confidence intervals exceeded the study-defined 0.02 benchmark, and both prediction intervals extended below it. The findings indicate a small average in-sample explanatory increment with substantial variation across cancers. For MCP readers, the analysis quantifies how within-gene transcript composition contributes to interpretation of gene-level proteomic measurements. Isoform-resolved measurements and experimental evidence would be needed to assess product-specific abundance and functional consequences.
+Analysis code and frozen derived results are available at https://github.com/seefreewind/cptac-transcript-usage-protein-abundance and archived at https://doi.org/10.5281/zenodo.24279929 (v1.0.0). Revised reporting files, complete gene-fit archives and jackknife diagnostics accompany the manuscript.
+All authors approved the manuscript and agreed to its publication. The study received no specific funding, and the authors declare no competing interests.
+Thank you for considering our manuscript.
+Sincerely,
+Da Lin
+Corresponding author, on behalf of all authors
+Department of Ophthalmology, The Second Affiliated Hospital of Wenzhou Medical University
+No. 109 Xueyuan West Road, Lucheng District, Wenzhou, Zhejiang Province, China
+Email aapkqwe@163.com

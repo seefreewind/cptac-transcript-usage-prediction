@@ -1,0 +1,9 @@
+support	top_k	weighted_contribution	original_pooled_mean	total_negative_contribution	share_of_total_negative_contribution	share_of_net_negative_mean	remaining_original_weight_contribution	definition
+common	1	-0.00010738134216769309	-0.005035919825246092	-0.01520467332558287	0.007062390612958245	0.02132308414231866	-0.004928538483078399	additive decomposition under original weights; no trimmed/reweighted replacement mean
+common	10	-0.0003525239745482634	-0.005035919825246092	-0.01520467332558287	0.023185238314533105	0.07000190368023512	-0.004683395850697828	additive decomposition under original weights; no trimmed/reweighted replacement mean
+common	50	-0.0008433601205753693	-0.005035919825246092	-0.01520467332558287	0.055467164766793114	0.16746893315247657	-0.004192559704670722	additive decomposition under original weights; no trimmed/reweighted replacement mean
+common	100	-0.001053007842666319	-0.005035919825246092	-0.01520467332558287	0.06925553874903471	0.20909940571082491	-0.003982911982579773	additive decomposition under original weights; no trimmed/reweighted replacement mean
+native	1	-1734.0430507598717	-1942.692137957164	-1942.7023634294965	0.8925932677091751	0.8925979659254208	-208.64908719729237	additive decomposition under original weights; no trimmed/reweighted replacement mean
+native	10	-1942.0527384444285	-1942.692137957164	-1942.7023634294965	0.9996656075591934	0.9996708693568874	-0.6393995127355083	additive decomposition under original weights; no trimmed/reweighted replacement mean
+native	50	-1942.6068757523262	-1942.692137957164	-1942.7023634294965	0.999950848015132	0.9999561113142057	-0.08526220483781799	additive decomposition under original weights; no trimmed/reweighted replacement mean
+native	100	-1942.673139904886	-1942.692137957164	-1942.7023634294965	0.9999849572815885	0.9999902207601983	-0.018998052277993338	additive decomposition under original weights; no trimmed/reweighted replacement mean

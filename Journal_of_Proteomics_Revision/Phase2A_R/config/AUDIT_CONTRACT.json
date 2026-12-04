@@ -1,0 +1,15 @@
+{
+ "scope":"saved-prediction arithmetic audit; bounded independent scalar regression only; no new full CV",
+ "primary":"sum paired SSE difference / sum squared test deviations from corresponding fold training outcome mean; gene-equal within repeat, repeat-equal within cancer, ten cancers equal",
+ "reproduction_tolerance":"absolute 1e-10 plus relative 1e-10; reported approximate targets checked against underlying full-precision Phase2A values",
+ "tail_unit":"cancer x gene x repeat for Literal A; native and shared support analyzed separately",
+ "tail_order":"most negative weighted contribution to original ten-cancer pooled mean: deltaR2/(100 * valid_genes_in_cancer_repeat)",
+ "tail_cutoffs":[1,10,50,100],
+ "bounded_refit_selection":"union of top 100 native and top 100 common units plus worst-contribution native A unit in each cancer; each available scored fold refitted once; inspect every paired test case in selected units",
+ "attribution_extrapolation_evidence":"test P outside training min/max and residualized P z>5, or test M1 leverage>10 times maximal train leverage; numeric diagnostic, not formal hypothesis test",
+ "attribution_small_denominator_evidence":"gene-repeat baseline per test <1e-6 times its case-weighted mean training outcome variance",
+ "attribution_coefficient_evidence":"large coefficient/condition alone insufficient; compare exact eligible native/common fits; label numeric sensitivity only with directly measured coefficient or perturbation evidence",
+ "refit_acceptance":"SVD predicted values relative disagreement<=1e-7; any disagreement adjudicated at 100-digit precision, not replaced in historical output",
+ "raw_RNA_small_positive":"stored transcript input >0 and <=1e-6, with inverse B positive values<=1e-6 separately recorded",
+ "no_trimming":true,"no_new_models":true,"no_new_bootstrap":true,"no_manuscript_rewriting":true
+}

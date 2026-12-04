@@ -1,0 +1,32 @@
+check	status	detail	scenario	representation
+HIGH_PRECISION_273	PASS	273 recomputed checks; maximum error 2.45491715917e-18		
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.49186e-16	A_normal	A
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.73472e-16	A_normal	B
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.65666e-16	B_fitted	A
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.66533e-16	B_fitted	B
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.45717e-16	B_purity	A
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.75207e-16	B_purity	B
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.40513e-16	B_RNA	A
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.64799e-16	B_RNA	B
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.56125e-16	C_rho025	A
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.49186e-16	C_rho025	B
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.71738e-16	C_rho070	A
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.61329e-16	C_rho070	B
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.78677e-16	D_skew	A
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.8735e-16	D_skew	B
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.61329e-16	D_t3	A
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.63064e-16	D_t3	B
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.75207e-16	D_mixture	A
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.56125e-16	D_mixture	B
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 2.08167e-16	E_real_masks	A
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.97758e-16	E_real_masks	B
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.73472e-16	F_high_leverage	A
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.73472e-16	F_high_leverage	B
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.8735e-16	F_collinear	A
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.80411e-16	F_collinear	B
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 1.40513e-16	F_nearconstant	A
+DRIVER_SHARED_WEIGHTS_MASK_DENOMINATOR	PASS	same W indexed by case IDs across12 genes and A/B; fixed denominator12; independent fit max error 2.04697e-16	F_nearconstant	B
+FALLBACK_TRIGGER	PASS	all273 historical near-singular fits use frozen MP100 geometry; no old-QR substitution		
+SCENARIO_INDEX_ORDER	PASS	retain frozen order; user enumeration is same13 names in a different presentation order		
+AUTHORIZATION_ONLY_OVERRIDE	PASS	new user authorization supersedes old execution_authorized=false; method/seed/N/B/gates unchanged		
+CHECKPOINT_REPLAY	PASS	NPZ round trip and identical seed replay; smoke payload SHA256 525b667d9e262c0d2139bddc839c49df1b377056a1ff2dcc3c0c26ff83bc6244		

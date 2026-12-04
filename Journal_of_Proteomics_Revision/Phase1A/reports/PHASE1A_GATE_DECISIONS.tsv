@@ -1,0 +1,9 @@
+gate	status	evidence
+G1	PASS	pre-run integrity and historical-compatible numeric verification; post integrity required
+G2	PASS	strict3126 and paired S3 case-specific membership verified
+G3	PARTIAL	S2 CI blocked combinations=4; no silent omissions
+G4	PARTIAL	paired delete-one-case differences; unavailable intervals retained
+G5	PARTIAL	analytic reference updated per deletion; no empirical qualification
+G6	PARTIAL	implementation validated; estimability failures reported
+G7	PARTIAL	dual representations retained; measurement uncertainty persists
+G8	PARTIAL	conditional quantitative contribution; no functional or predictive validation

@@ -1,0 +1,24 @@
+{
+  "fingerprint": "c743717b2b3270fafba91b3d4476e68fa3ac8a8430add66ab5f2db4340ea792a",
+  "sha256": "dab8ca700cd5e93a107a0c8ef7eada207789e9943cd2622f7807fa2ec83ca16a",
+  "input_hashes": [
+    {
+      "cancer": "GBM",
+      "layer": "rna_isoform",
+      "path": "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/GBM/GBM_RNAseq_isoform_FPKM_log2_Tumor.txt",
+      "sha256_before": "cbd505cdb2e2ff34af3c76d8fe208fba0f5a2a58f91351d9725302c33661bb41"
+    },
+    {
+      "cancer": "GBM",
+      "layer": "cnv",
+      "path": "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/GBM/GBM_WES_CNV_gene_ratio_log2.txt",
+      "sha256_before": "f335ca4ca477b46ae7455f9aaa0773c7b504e8a87f94121e5eddb59862a85835"
+    },
+    {
+      "cancer": "GBM",
+      "layer": "phenotype",
+      "path": "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/phase0_5/acquisition/GBM/GBM_phenotype.txt",
+      "sha256_before": "807c6b83236dfb96c10b8ad224f68b21fb356bca4bd14514095cb1c5256ea575"
+    }
+  ]
+}

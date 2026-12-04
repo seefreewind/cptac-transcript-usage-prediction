@@ -1,0 +1,50 @@
+[
+  {
+    "key": "journal_scope",
+    "url": "https://www.sciencedirect.com/journal/journal-of-proteomics/about/aims-and-scope",
+    "status": "BLOCKED",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "key": "journal_guide",
+    "url": "https://www.sciencedirect.com/journal/journal-of-proteomics/publish/guide-for-authors",
+    "status": "BLOCKED",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "key": "journal_shop",
+    "url": "https://shop.elsevier.com/journals/journal-of-proteomics/1874-3919",
+    "status": 200,
+    "bytes": 181133
+  },
+  {
+    "key": "linkedomics",
+    "url": "https://www.linkedomics.org/linkedomicskb/download.php",
+    "status": "BLOCKED",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "key": "elsevier_ai",
+    "url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+    "status": 200,
+    "bytes": 388275
+  },
+  {
+    "key": "elsevier_data",
+    "url": "https://www.elsevier.com/about/policies-and-standards/research-data",
+    "status": 200,
+    "bytes": 217240
+  },
+  {
+    "key": "github_release",
+    "url": "https://api.github.com/repos/seefreewind/cptac-transcript-usage-protein-abundance/releases/tags/v1.0.0",
+    "status": "BLOCKED",
+    "error": "HTTP Error 403: rate limit exceeded"
+  },
+  {
+    "key": "zenodo",
+    "url": "https://zenodo.org/api/records/24279929",
+    "status": "BLOCKED",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

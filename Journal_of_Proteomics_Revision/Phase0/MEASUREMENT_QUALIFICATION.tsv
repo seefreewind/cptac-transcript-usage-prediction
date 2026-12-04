@@ -1,0 +1,10 @@
+item	status	evidence	interpretive_limit
+RNA transform	PARTIAL	log2 FPKM label; floor/pseudocount unresolved	conditional two-representation arithmetic study only
+Literal A/B	VERIFIED_ARITHMETIC	2^Y and 2^Y-1; 0 maps to1/0	neither identifies original transcript abundance
+RSEM versus G	PARTIAL	RSEM UQ1500; G sums measured inverted FPKM	rank correlation is not measurement equivalence
+WES_purity	UNKNOWN_ESTIMATOR	numeric field documented; exact estimator not recovered	residual confounding possible
+Protein normalization	PARTIAL	filename reference intensity; portal MS1 intensity label	do not call absolute or isoform protein
+Pairing	PARTIAL	case-level intersection1027	aliquot/tissue block UNKNOWN
+Annotation	PASS	v34 frozen mappings;10795 candidates	reference identity is not tumor dominant isoform
+Eligibility	PASS	N>=71; complete cases; numerical checks	outcome observability selection
+Case membership	PASS_PRIMARY	deterministic mask in fit_rows	sensitivity masks need separate reconstruction

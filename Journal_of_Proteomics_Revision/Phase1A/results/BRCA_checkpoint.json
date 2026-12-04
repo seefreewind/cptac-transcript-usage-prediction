@@ -1,0 +1,18 @@
+{
+  "cancer": "BRCA",
+  "fingerprint": "2de08c4f74c17632ffa7f146b0520b2c6345a8cf643ff28b9b3c0627347d9193",
+  "payload_hashes": {
+    "results/BRCA_estimates.tsv.gz": "2d57b16a363fa8e9f9867a50f7f9505337b52a6ae13e1e28c208603dd9573dc3",
+    "results/BRCA_replicates.tsv.gz": "4182daa25b86d9b98f7f75359706a1e5b3afc2cddb3fed0f8ce593992c83605d",
+    "results/BRCA_failures.tsv.gz": "f6323a200d3d834928a5b6b3a7792494a3cc600526a33c9872f15b250b59f3c0",
+    "results/BRCA_validation.tsv.gz": "cea02032ecfe526eb71b738a94d762d7f68fe9f35405132d50ad8f300ab6daa8",
+    "results/BRCA_matched.tsv.gz": "07f9b3f0e3339214c6d52e736b89c1371204bd02bbdc5fcd7e70ccde0d706201",
+    "results/BRCA_genes.tsv.gz": "a4e0ce56b6cff0a6b7f09520cda8b5207c952995f3faf2bcee10e451bf60d173",
+    "results/BRCA_selection.tsv.gz": "d5847e744a60a59d282b5670e619925b41dd9aedcb7672792f9efa059f3a8ecd",
+    "results/BRCA_contrasts.tsv.gz": "7444cf55597e5279339b501a24b7c2b80a6c6765f5f6397262c1ec3242a52ae0",
+    "results/BRCA_methods.tsv.gz": "bec2d9f70d9b187bd7cf573c0081eafd366b3bf9590c61c0c397912ffd5bce66"
+  },
+  "elapsed_seconds": 41.46563196182251,
+  "peak_rss_bytes": 1083228160,
+  "S3_genes": 3126
+}

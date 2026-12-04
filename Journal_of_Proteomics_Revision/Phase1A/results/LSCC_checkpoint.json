@@ -1,0 +1,18 @@
+{
+  "cancer": "LSCC",
+  "fingerprint": "2de08c4f74c17632ffa7f146b0520b2c6345a8cf643ff28b9b3c0627347d9193",
+  "payload_hashes": {
+    "results/LSCC_estimates.tsv.gz": "db257acdc196e09bbf98a9d80568ad1a17d2ce132b24eb7e72b0229cb075449b",
+    "results/LSCC_replicates.tsv.gz": "42d16aa7712cda87d017ea60c0fceb684ceacb82f5e7b7aa428ab1af8ee30249",
+    "results/LSCC_failures.tsv.gz": "ca488ceab7c7281cdf794bd42f8ec781c66d4e2dc8af9c076ba75dc814321051",
+    "results/LSCC_validation.tsv.gz": "742d3c3302849149b961d657544838e87ecf04363122f91fe54940cf2ddbdf6c",
+    "results/LSCC_matched.tsv.gz": "bdcb4a75a4b617ed66a47a7c8cab1e9c9e400fe4e3667e2a65398cc61fc19d28",
+    "results/LSCC_genes.tsv.gz": "971f75b7308cd58ef378ac3b9101a8acdb777fca170e7831531b4acfd5c02ac1",
+    "results/LSCC_selection.tsv.gz": "082abb997dfdf0187d9a5ce70f8f699417298293ac9d04d070b25eba8ca5caab",
+    "results/LSCC_contrasts.tsv.gz": "a5a97432c2335f0e671478556889dce08977b4a2a598412226a4d59919049dd3",
+    "results/LSCC_methods.tsv.gz": "ca401499e1935880580226e8a785f215d8fd8df4ac130e947b5d24fd9f911c51"
+  },
+  "elapsed_seconds": 57.41208791732788,
+  "peak_rss_bytes": 1348091904,
+  "S3_genes": 3126
+}

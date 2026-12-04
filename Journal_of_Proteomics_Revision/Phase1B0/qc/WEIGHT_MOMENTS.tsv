@@ -1,0 +1,3 @@
+check	method	mean	variance	third	fourth	status
+EXACT_WEIGHT_MOMENTS	Rademacher	0.0	1.0	0.0	1.0	PASS
+EXACT_WEIGHT_MOMENTS	Mammen	0.0	1.0	1.0	2.0000000000000004	PASS

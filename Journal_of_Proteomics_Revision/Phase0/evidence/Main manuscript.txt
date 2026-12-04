@@ -1,0 +1,405 @@
+Cancer-Specific Heterogeneity in the Incremental Explanatory Value of Transcript Usage for Protein Abundance
+Yu Zhang¹, Ying Chen², Yue Liu², Da Lin¹*
+¹ Department of Ophthalmology, The Second Affiliated Hospital of Wenzhou Medical University, No. 109 Xueyuan West Road, Lucheng District, Wenzhou, Zhejiang Province, China
+² Wenzhou Medical University, Wenzhou, China
+*Corresponding author: Da Lin. Email: aapkqwe@163.com
+Running title Transcript usage and protein abundance across cancers
+Article type Original Research
+Abstract
+Gene-level RNA expression summarizes abundance while leaving transcript composition unresolved. We assessed the incremental in-sample explanatory information that a prespecified principal-transcript proportion provides for gene-level protein abundance. The models adjusted for reconstructed gene-level RNA, WES_purity and copy-number variation. We analyzed 1,027 case-level matched tumors across ten CPTAC cancer cohorts. Principal transcripts were assigned using GENCODE v34, unique MANE Select annotations and an APPRIS principal-1 fallback. We retained two co-primary inverse transformations because the original transcript-expression transformation remained unresolved. Gene-specific nested models estimated partial R² within each cancer. We synthesized cancer-level means using restricted maximum likelihood and Hartung-Knapp inference.
+Pooled mean partial R² was 0.0248 for Literal A (95% CI, 0.0222 to 0.0274, 95% PI, 0.0164 to 0.0332). For Literal B, it was 0.0240 (95% CI, 0.0216 to 0.0263, 95% PI, 0.0164 to 0.0315). Both confidence intervals lay above the study-defined 0.02 benchmark, and both prediction intervals extended below it. Between-cancer heterogeneity was substantial (I² = 0.918 and 0.910). Cohort-exclusion analyses preserved the pooled findings, although cancer-level estimates varied with RNA representation. A positive model-based finite-sample null reference provided context for the raw partial R² estimates.
+Principal-transcript proportion explained a modest additional share of in-sample residual variation under the specified models. The magnitude varied across cohorts and RNA representations. Each cancer-level mean summarized its eligible gene set, and these sets varied between cancers. The findings support a conditional association in the studied cohorts. External predictive gain, unbiased biological effects and protein functional consequences require further evaluation.
+Keywords transcript usage, proteogenomics, CPTAC, protein abundance, partial R², heterogeneity
+Introduction
+Gene-level RNA expression is widely used in cancer proteogenomics to relate transcriptional variation to measured protein abundance. [1] Aggregating transcripts into one gene-level value leaves their relative contributions unresolved. Transcripts from the same gene can encode different protein sequences, and similar total RNA abundance can coexist with different transcript compositions. [2] Establishing whether measured protein abundance reflects this compositional information would clarify the information captured by gene-level RNA summaries. It would also identify an additional dimension of RNA-protein association.
+Cancer transcript diversity has been characterized through complementary approaches. Kahles et al. catalogued pan-cancer splicing events, while Vitting-Seerup and Sandelin identified isoform switches with predicted protein consequences. [2, 3] IsoformSwitchAnalyzeR and satuRn support isoform-switch analysis and differential transcript usage testing. [4, 5] Baldoni et al. showed that read-to-transcript ambiguity introduces quantification uncertainty relevant to usage inference. [6] Transcript-to-protein modeling has also advanced. Arnaout et al. modeled gene-level protein abundance across ten Clinical Proteomic Tumor Analysis Consortium (CPTAC) cancer cohorts. Their predictors included transcripts of the cognate gene and its interacting partners. [7] Karakulak et al. examined dominant-transcript switches in melanoma, ovarian cancer and acute myeloid leukemia. They linked these switches to graded peptide evidence and predicted changes in protein and drug interactions. [8]
+These approaches address related questions through distinct outcomes. Differential transcript usage studies identify changes in transcript composition between conditions. [5] Isoform-level protein studies evaluate translated products using peptide evidence, whose specificity depends on whether the peptides distinguish individual isoforms. [8] Conventional gene-level protein measurements can aggregate evidence shared among isoforms. [9] Arnaout et al. evaluated protein prediction and regression coefficients in pooled tumor and normal samples using cognate and interactor transcripts. [7] Here, we ask how much additional within-gene explanatory information one predefined transcript proportion carries after accounting for total RNA expression. Answering this question requires a defined incremental estimand and separate uncertainty assessments for its cross-cancer average and variation among cancers.
+MANE Select and APPRIS provide reference transcript annotations. [10, 11] We defined the estimand using one reference principal transcript per eligible gene, selected from GENCODE v34 before protein fitting. Selection used a unique MANE Select annotation, with a unique APPRIS principal-1 fallback for genes without MANE annotations. The principal transcript's proportion of reconstructed gene-level RNA was the single additional predictor in nested models of gene-level protein abundance. Partial R² quantified the resulting in-sample increment. Random-effects synthesis provided a confidence interval for the pooled mean and a prediction interval for cancer-level variation. [12] Two co-primary inverse transformations represented unresolved uncertainty about the original transcript-expression scale and provided paired representations of the same RNA data.
+Our objective was to quantify this incremental explanatory value across ten CPTAC cancer cohorts comprising 1,027 case-level matched tumor observations. We hypothesized that principal-transcript proportion adds explanatory information beyond reconstructed gene-level RNA expression, whole-exome-sequencing-derived tumor purity and gene-level copy-number variation. We also hypothesized that its magnitude varies across cancer cohorts. A secondary analysis examined whether predicted structural annotation differences between principal and alternative proteins were associated with gene-level incremental explanatory estimates. The primary outcome was gene-level protein abundance. Product-resolved measurements and functional assays would be needed to assess individual isoforms and protein functional loss.
+Materials and Methods
+Study design and data sources
+We performed a secondary analysis of public processed CPTAC data distributed through LinkedOmicsKB Release 1. The source objects belonged to the May 2023 freeze at https://cptac-pancancer-data.s3.us-west-2.amazonaws.com/data_freeze_v1.2_reorganized/. Ten cohorts supplied tumor gene RNA, transcript RNA, global protein, copy-number, phenotype and clinical matrices. Acquisition records retained object URLs, byte counts and SHA256 hashes. Acquisition checks validated seventy required matrices. BRCA transcript RNA, UCEC gene RNA and PDAC copy-number data were read from validated replacement downloads. The original acquisition copies and historical results were preserved.
+Cohort reconstruction and measurement levels
+Tumor case identifiers were intersected across gene RNA, transcript RNA and protein matrices. The intersection contained 1,027 cases, comprising 121 BRCA, 103 CCRCC, 96 COAD, 99 GBM, 108 HNSCC, 108 LSCC, 110 LUAD, 82 OV, 105 PDAC and 95 UCEC cases. Adjacent-normal columns and unmatched identifiers were excluded from this intersection. The matrices identified cases without aliquot barcodes. The historical GDC audit found more than one Primary Tumor sample for 544 matched cases. Pairing was recorded at case level, and tissue-block identity remained unresolved.
+The published transcript matrices contained 108,777 versioned transcript rows per cancer, described as upper-quartile-normalized log₂ FPKM. Published gene RNA used upper-quartile-normalized RSEM values, with the coding-gene upper quartile scaled to 1,500 before log₂ transformation. We reconstructed the primary gene-expression covariate from the transcript matrix so that total RNA and transcript usage shared a measurement source. Published RSEM values were used in a sensitivity analysis. The protein outcome was the distributed gene-level value on the published log₂ scale. Transcript-level RNA, gene-level protein and predicted translated sequences were tracked separately.
+Principal-transcript definition and annotation
+Transcript-to-gene mapping used the frozen GENCODE v34 annotation on GRCh38.p13. The GTF SHA256 was 941926bde63e86f4eebbd29a8f747937288750da6b7dda8b21a920980c38b6e1. A unique MANE Select transcript defined the principal transcript. For a gene with no MANE annotation, a unique APPRIS principal-1 transcript supplied the fallback. MANE retained precedence where tags disagreed. Genes with an ambiguous principal assignment were excluded. Candidate genes required at least two measured transcript rows and the principal transcript in the matrix, yielding 10,795 candidates. Principal selection used annotation before examination of protein associations.
+Co-primary inverse transformations and transcript usage
+The stored transcript values were nonnegative and contained exact zeros and small positive values. The transcript-scale audit could not identify a unique original inverse. Both literal inverses were therefore retained as co-primary representations. For stored value Y, Literal A used X = 2^Y, and Literal B used X = 2^Y − 1. For each gene and case, G was the sum of X over the measured transcripts mapped to that gene, and principal-transcript proportion P was X_principal/G. The RNA covariate was log₂(G).
+A stored zero became one under A and remained zero under B. An all-zero stored transcript vector therefore produced equal transcript shares under A. Under B, it produced G = 0, and the corresponding gene-case observation was excluded. A prespecified A sensitivity removed gene-case observations whose stored transcript values were all zero. Both transformations used the same biological observations and were analyzed together to represent the unresolved measurement ambiguity.
+Nested models, eligibility and missingness
+For each cancer, gene and transformation, the reduced model was protein abundance ~ intercept + log₂(G) + WES tumor purity + gene-level CNV. The full model added P. CNV was the gene-level log₂ copy-number ratio matched by versioned ENSG identifier. Each nested model pair used identical complete cases, with at least 71 required in every cancer, including OV. A case was excluded from the relevant gene fit if it was absent from the CNV headers or lacked any required numeric value. Missing protein values remained missing. Protein missingness was summarized as data completeness, independently of biological absence.
+The phenotype columns were WES_purity and ESTIMATE_ESTIMATEScore. We used the latter as a composite ESTIMATE score in a covariate-replacement sensitivity. Available source records left the specific WES purity estimator unresolved. They also left a discrepancy between the portal label "Log2 MS1 intensity" and the matrix filename describing log₂ reference-intensity-normalized protein abundance. Supplementary Methods provide the variable dictionary, source labels and missing-value rules. The 71-case eligibility gate used the planning values of partial R² = 0.10, two-sided α = 0.05 and power = 0.80 under the specified approximation. The 71-case gate provides no per-gene guarantee of 80% power at partial R² = 0.02.
+Predictors were standardized using population standard deviations, and an intercept was included. Ordinary least squares used a singular-value decomposition with rank tolerance max(n,p) × machine epsilon × largest singular value. Zero-variance outcomes, rank-deficient designs and principal proportions without residual variation after projection on the reduced design were recorded as unestimated. Their partial R² values were excluded from means. Residual-variation tolerance was 10⁻¹⁸ × max(1, P′P). Small negative residual-sum-of-squares differences within the frozen floating-point tolerance could be clipped to zero. The numerical checks reported zero clipping events.
+Incremental explanatory value and cancer-level inference
+Partial R² was defined as (RSS_M0 − RSS_M1)/RSS_M0, the proportion of the reduced model's residual sum of squares explained by adding the transcript-usage predictor. Conventional model R² and adjusted R² were retained as separate outputs. The cancer-level estimand was the unweighted arithmetic mean of partial R² across successful gene fits. Medians, quantiles and threshold proportions described its distribution. Models were fitted to the observed cases, and external prediction was left for future evaluation.
+Cancer-level uncertainty used a delete-one-case jackknife over active cases, defined as cases contributing to at least one originally successful gene fit. The original successful-gene pool was fixed, and only genes using the omitted case were refitted. Refits proceeded directly to numerical validity checks after deletion, without reapplying the original N ≥ 71 eligibility gate. Rank-deficient, zero-variance-design or nonpositive-reduced-RSS refits were omitted from the replicate mean, reducing its denominator. With m active cases and replicate means θ_(−i), the standard error was sqrt[(m−1)/m × Σ(θ_(−i)−mean_jackknife)²]. Intervals used the full-data mean ± t_(m−1,0.975) × standard error. Supplementary Methods describe the refit failure rules and diagnostics. Gene-level tests used a one-degree-of-freedom nested F statistic and within-cancer Benjamini-Hochberg adjustment as descriptive screens. Gene discovery and ranking were outside the manuscript objective. Historical aggregate diagnostics documented refit omissions in 14 of 20 primary cancer-transformation combinations, with maximum denominator reductions of one to three genes per replicate. The original analysis retained aggregate diagnostics. A subsequent technical reproduction from byte-verified inputs saved all 1,992 delete-one-case replicates, including refit failures and denominator changes. It reproduced the cancer-level standard errors and pooled synthesis within the frozen numerical tolerance. The reproduction verifies numerical agreement under the frozen refit rules. Interval calibration under departures from the model assumptions requires separate assessment.
+For one added predictor, 1/(df_residual_M1 + 1) was retained as an analytical null reference for partial R². Its classical conditional-model interpretation assumes a fixed full-rank nested design and independent, homoscedastic Gaussian errors under the null added coefficient. Stored null-excess values were calculated as observed partial R² minus this reference and averaged over the same successful fits. Negative values were retained. Calibration under heteroscedasticity, correlated errors and data-dependent eligibility remains unverified. Raw partial R² was the primary endpoint.
+Random-effects synthesis and heterogeneity
+Cancer-level means and jackknife standard errors entered a restricted-maximum-likelihood random-effects synthesis. For cancer c, weight w_c was 1/(SE_c²+τ²), and the pooled mean was Σw_cθ_c/Σw_c. Hartung-Knapp variance was [Σw_c(θ_c−μ)²/(k−1)]/Σw_c. Confidence intervals used t_(k−1,0.975). The 95% prediction interval was μ ± t_(k−2,0.975) × sqrt(τ²+SE_HK²). Cochran Q used inverse within-cancer variance weights, and I² was max[0,(Q−k+1)/Q]. The prespecified study-defined benchmark was 0.02 for raw cancer-level mean partial R² and its pooled summary. The threshold was an internal interpretive choice, with external clinical utility calibration remaining unavailable. The later public archive documents the protocol and outputs retrospectively. Prediction intervals described cancer-level means under the random-effects distribution. Each cancer was fitted separately, and the pooled estimate synthesized its mean of gene-specific increments.
+Sensitivities and heterogeneity audit
+Prespecified cohort-influence checks omitted each cancer in turn and excluded ovarian cancer. The A/B common-gene analysis retained genes successfully fitted under both transformations within each cancer, using each transformation's original complete-case membership. M0 and M1 shared cases within each gene-transformation pair. A/B case sets and eligible gene sets across cancers could differ. Measurement sensitivities removed stored-all-zero gene-case observations under A, replaced reconstructed RNA with published RSEM, replaced WES_purity with ESTIMATE_ESTIMATEScore, and used Candidate C. Candidate C assigned X = 2^Y when Y > 0 and X = 0 when Y = 0, retaining cases with G > 0. Further checks removed CNV when its finite M1 variance-inflation factor exceeded ten and removed cases with absolute M0 Pearson residuals above four in one pass. Residuals were divided by sqrt(RSS_M0/df_M0) without leverage adjustment, and refits required at least 71 remaining cases. CLR remained unexecuted because the replacement one-degree-of-freedom contrast was undefined. Phosphosite quantities were ancillary to the gene-level protein outcome.
+The measurement and heterogeneity audit described distribution concentration, effective sample size, transcript-usage variability, covariate structure, protein coverage and influence. Cohort-level correlations were exploratory ecological summaries with multiple-testing adjustment. Meta-regression required at least fifteen cohorts under the frozen rule, and no moderator model was fitted with the ten available cohorts.
+Secondary predicted structural annotation comparison
+The secondary comparison used GENCODE v34 translated sequences and version-matched Ensembl 100 annotations with Pfam 32.0, SignalP 4.1 and TMHMM 2.0c. S2 required a measured alternative protein-coding transcript with a different predicted sequence and a supported difference in at least one of those feature annotations. S1 required a different sequence without such a supported feature difference. S0 had identical compared sequences, and unresolved annotations formed a separate class. Sequence comparison used exact string equality. Residue-aligned domain truncation remained unestimated.
+The outcome was the stored primary partial R² for each successful gene-cancer fit. The model estimated the S2-minus-S1 coefficient with cancer indicators and covariates for principal length, Pfam count, Pfam coverage and alternative protein-coding transcript count. It also adjusted for complete-case count, protein observation fraction and median log₂(G). Inference used gene-cluster-robust standard errors. The frozen VIF rule removed measured-transcript count. The prespecified study-defined benchmark was an adjusted S2-minus-S1 difference of 0.005. The secondary-analysis lock set this value at half the approximately 0.01 cross-cancer spread described in the preceding audit. This internal interpretive threshold lacked external biological utility calibration. Supporting checks included annotation-opportunity adjustment, an overlapping annotation window, length quintiles and mapping-ambiguity sensitivity. Full methods and results are supplied in the supplement.
+Software and reproducibility
+ChatGPT (OpenAI) was used to assist with code writing. It was also used for translation, language polishing, and formatting.
+The archived numerical analyses used Python 3.11.15, NumPy 2.4.6 and SciPy 1.17.1, with BLAS-related thread counts set to one before importing NumPy. Regression and cluster-robust inference were implemented in the archived NumPy code. Figure-export scripts rendered existing results into figures and tables and preserved historical inputs. Figure and table manifests record source paths, columns and procedures. SHA256 records identify the manuscript package and the frozen upstream records.
+Results
+Cohort reconstruction and multi-omics coverage
+All ten cohorts reproduced the validated case intersections, totaling 1,027 matched cases (Table 1, Figure 1). CNV headers covered 1,012 of these cases. Numeric purity and gene-level protein availability further determined the cases contributing to each model. Protein matrix cell missingness ranged from 0.147 to 0.234 across cohorts. Successful gene fits therefore used subsets of the matched cohort. The 71-case gate was applied across all cancers, including OV. Candidate annotations and coverage were fixed before model fitting.
+Table 1. Cohort characteristics and measurement coverage.
+Cancer
+Case-level matched tumors
+CNV header coverage
+Protein matrix cell missingness
+BRCA
+121
+112/121
+17.74%
+CCRCC
+103
+103/103
+19.75%
+COAD
+96
+95/96
+23.39%
+GBM
+99
+99/99
+14.66%
+HNSCC
+108
+108/108
+18.07%
+LSCC
+108
+108/108
+15.13%
+LUAD
+110
+109/110
+16.91%
+OV
+82
+78/82
+20.84%
+PDAC
+105
+105/105
+21.94%
+UCEC
+95
+95/95
+17.58%
+
+Counts describe case-level intersections. CNV header coverage summarizes case availability before gene-specific complete-case filtering. Protein missingness is the fraction of missing matrix cells and is reported at the matrix-cell level.
+
+Figure 1. Study design and measurement levels. Panel A shows ten CPTAC cohorts, their individual sample counts and the total of 1,027 case-level matched tumor observations. Panel B shows the published gene RNA, transcript RNA and gene-level protein layers. Panel C shows GENCODE v34 principal-transcript assignment using a unique MANE Select annotation, with a unique APPRIS principal-1 fallback when MANE is absent. This procedure yielded 10,795 candidates. Panel D shows within-cancer nested models for gene-level partial R², cancer-level jackknife uncertainty, REML synthesis, Hartung-Knapp confidence intervals and prediction intervals. Gene-specific complete-case counts are smaller than cohort intersections. Matching used case identifiers, with aliquot-level correspondence unresolved.
+Transcript measurement and principal-transcript assignment
+GENCODE v34 mapping identified 10,795 candidate genes with a principal transcript and at least two measured transcript rows. Under Literal A, successful fits ranged from 4,010 in COAD to 6,577 in LSCC. Under Literal B, the corresponding range was 3,949 to 6,528 (Table 2). OV contributed 4,317 and 4,230 successful genes under A and B. Both transformations retained their frozen definitions and their different handling of stored zeros. Supplementary Tables S1 and S4 provide the complete gene-level fit records and eligibility summaries in their original order.
+Table 2. Cancer-specific partial R² estimates.
+Cancer
+Transformation
+Successful gene fits
+Mean partial R²
+Median partial R²
+95% jackknife CI
+BRCA
+Literal A
+5988
+0.0268
+0.0113
+0.0240–0.0296
+CCRCC
+Literal A
+5415
+0.0211
+0.0081
+0.0195–0.0226
+COAD
+Literal A
+4010
+0.0204
+0.0086
+0.0180–0.0228
+GBM
+Literal A
+6216
+0.0281
+0.0106
+0.0256–0.0307
+HNSCC
+Literal A
+5710
+0.0255
+0.0099
+0.0238–0.0273
+LSCC
+Literal A
+6577
+0.0281
+0.0107
+0.0261–0.0300
+LUAD
+Literal A
+6263
+0.0223
+0.0087
+0.0193–0.0254
+OV
+Literal A
+4317
+0.0271
+0.0113
+0.0243–0.0299
+PDAC
+Literal A
+5282
+0.0197
+0.0082
+0.0180–0.0215
+UCEC
+Literal A
+5549
+0.0292
+0.0121
+0.0272–0.0313
+BRCA
+Literal B
+5906
+0.0263
+0.0110
+0.0232–0.0294
+CCRCC
+Literal B
+5375
+0.0208
+0.0080
+0.0193–0.0223
+COAD
+Literal B
+3949
+0.0202
+0.0087
+0.0177–0.0226
+GBM
+Literal B
+6171
+0.0264
+0.0101
+0.0242–0.0286
+HNSCC
+Literal B
+5659
+0.0242
+0.0095
+0.0226–0.0259
+LSCC
+Literal B
+6528
+0.0266
+0.0102
+0.0247–0.0285
+LUAD
+Literal B
+6224
+0.0215
+0.0086
+0.0188–0.0242
+OV
+Literal B
+4230
+0.0262
+0.0112
+0.0234–0.0289
+PDAC
+Literal B
+5246
+0.0193
+0.0082
+0.0176–0.0210
+UCEC
+Literal B
+5498
+0.0284
+0.0118
+0.0266–0.0302
+
+Within-cancer summaries include every successful gene fit under Literal A or B, with at least 71 complete cases per fit. Intervals are 95% delete-one-case jackknife CIs.
+Incremental explanatory value of principal-transcript proportion
+Principal-transcript proportion contributed a small average increment beyond reconstructed RNA, WES purity and CNV (Figure 2). The pooled mean partial R² was 0.024810 under Literal A, with a 95% confidence interval of 0.022221–0.027399. Literal B yielded 0.023964, with a 95% confidence interval of 0.021622–0.026306 (Table 3). Both pooled lower confidence bounds exceeded the prespecified 0.02 threshold.
+Across the twenty cohort-transformation combinations, mean model-based null expectations ranged from 0.0098 to 0.0136. Corresponding mean null-excess values ranged from 0.0089 to 0.0181 (Supplementary Table S8). These descriptive summaries provide context for the positive in-sample increment expected when adding one predictor under a null association. Raw partial R² remained the primary endpoint, and out-of-sample predictive gain remained unestimated.
+Table 3. Random-effects synthesis of cancer-level means.
+Transformation
+Pooled mean partial R²
+Hartung–Knapp 95% CI
+τ²
+I²
+95% prediction interval
+Literal A
+0.0248
+0.0222–0.0274
+1.19e-05
+91.8%
+0.0164–0.0332
+Literal B
+0.0240
+0.0216–0.0263
+9.63e-06
+91.0%
+0.0164–0.0315
+
+The primary synthesis includes ten cancer-level means. The confidence interval quantifies uncertainty in the pooled mean, and the prediction interval describes variation among cancer-level means under the random-effects model. The study-defined interpretive benchmark is 0.02.
+
+Figure 2. Nested models and primary pooled incremental explanation. In panel A, G is the sum of reconstructed linear transcript values, and P is the principal-transcript value divided by G. The outcome is gene-level protein abundance. M0 includes log₂(G), WES purity and CNV, and M1 adds P. Partial R² is (RSS_M0 − RSS_M1)/RSS_M0. Panel B shows pooled cancer-level means and 95% Hartung-Knapp CIs from ten cohorts. Blue denotes Literal A, red denotes Literal B, and the dashed line marks the study-defined 0.02 benchmark. Both co-primary representations use the same underlying tumors. Figure 4 presents the prediction intervals.
+Gene-level distributions were right-skewed in every cancer (Figure 3). Medians were approximately 0.008 to 0.012, below cancer-level means of approximately 0.020 to 0.029. The highest 1% of genes contributed 0.099 to 0.125 of the nonnegative partial-R² sum, and the highest 10% contributed 0.465 to 0.508. Thus, the means summarized many small increments and a substantial upper tail. Full distributions and concentration summaries are supplied.
+
+Figure 3. Primary gene-level partial R² distributions. Panel A shows empirical cumulative distribution functions (ECDFs) over the main range from 0 to 0.10. Supplementary Figure S2 shows the full range from 0 to 1, including the upper tail. Panel B shows cancer-level means as circles and medians as open squares, with the study-defined 0.02 reference line. Rows separate Literal A and B. Cancer colors and order are consistent across the ECDF panels. Every successful primary gene fit contributes, with counts given in Table 2. ECDFs and medians are descriptive summaries.
+Cancer-specific heterogeneity
+Random-effects I² was 0.918 under A and 0.910 under B (Figure 4, Table 3). The 95% prediction intervals were 0.016420–0.033200 and 0.016419–0.031509. Both included values below 0.02. Cancer-level confidence intervals lay entirely above 0.02 for BRCA, GBM, HNSCC, LSCC, OV and UCEC under both transformations. CCRCC, COAD, LUAD and PDAC intervals included values at or below that threshold. The pooled average and the variability among cancer-level means were both retained in the primary interpretation.
+
+Figure 4. Primary cancer-specific heterogeneity. Panels A and B show Literal A and B. Circles indicate cancer-level mean partial R² with 95% delete-one-case jackknife CIs, and n gives the number of successful gene fits. Diamonds and thick bars indicate REML pooled means and 95% Hartung-Knapp CIs. Thin grey lines indicate 95% prediction intervals. The dashed vertical line marks the study-defined 0.02 benchmark. Confidence intervals quantify uncertainty in the pooled mean, and prediction intervals describe variation among cancer-level means under the random-effects model. Both panels retain all ten cancers in a fixed order. I² is reported as a percentage.
+The heterogeneity audit reproduced the primary summaries and identified variation associated with measurement features and cancer cohorts. The highest and lowest cancer-level means differed by approximately 0.01 partial R², alongside small jackknife standard errors and high I². Cohort-level protein missingness correlated negatively with cancer-level mean partial R². Spearman coefficients were approximately −0.72 and −0.75, with BH q values of 0.11 and 0.08. Within-cancer correlations between gene coverage and partial R² were approximately 0.01 to 0.07. The cohort count fell below the prespecified minimum for meta-regression.
+Common-gene, cohort-influence and measurement sensitivities
+Within-cancer A/B common-gene analyses retained pooled confidence intervals above 0.02 under both inverses (Figure 5, Table 4). Excluding OV yielded pooled means of 0.024571 and 0.023734, with confidence intervals of 0.021697–0.027444 and 0.021146–0.026323. I² remained 0.925 and 0.917, and the prediction intervals continued to include values below 0.02. All leave-one-cancer-out pooled confidence intervals retained lower bounds above 0.02. The largest absolute change in the pooled mean after omitting one cancer was approximately 0.00059.
+Table 4. Cohort-influence and common-gene sensitivity summaries.
+Analysis
+Transformation
+Pooled mean
+95% CI
+95% PI
+I²
+All ten cohorts
+Literal A
+0.0248
+0.0222–0.0274
+0.0164–0.0332
+91.8%
+Excluding ovarian cancer
+Literal A
+0.0246
+0.0217–0.0274
+0.0156–0.0335
+92.5%
+Within-cancer common genes
+Literal A
+0.0249
+0.0223–0.0275
+0.0165–0.0333
+91.7%
+All ten cohorts
+Literal B
+0.0240
+0.0216–0.0263
+0.0164–0.0315
+91.0%
+Excluding ovarian cancer
+Literal B
+0.0237
+0.0211–0.0263
+0.0157–0.0318
+91.7%
+Within-cancer common genes
+Literal B
+0.0240
+0.0216–0.0263
+0.0164–0.0315
+91.0%
+
+Primary sensitivity summaries report stored REML means, 95% Hartung-Knapp CIs, 95% PIs and I². All-ten and common-gene analyses include ten cancers, and the OV-exclusion analysis includes nine. Both inverse transformations are co-primary representations. Supplementary Table S2 reports leave-one-cancer-out results.
+
+Figure 5. Common-gene and cohort-influence sensitivities. Panel A shows cancer-level means for genes successfully fitted under both Literal A and B, alongside an identity line. Each transformation retains its original gene-specific cases. The panel's legend identifies cancer colors. Panel B shows REML means and 95% Hartung-Knapp CIs for all-ten, common-gene and ovarian-cancer-exclusion analyses. Panel C shows all ten leave-one-cancer-out analyses under each transformation. Panels B and C share horizontal scales and the study-defined 0.02 reference. Blue denotes A, and red denotes B. All-ten and common-gene syntheses include ten cancer means, and cancer-exclusion syntheses include nine. A/B are co-primary representations of shared biological observations. Gene sets can differ across cancers.
+Replacing reconstructed RNA with published RSEM changed some cancer-level means. In COAD, Literal A changed from 0.020390 to 0.018531, and Literal B changed from 0.020168 to 0.017580. Literal B changed from 0.021499 to 0.019629 in LUAD and from 0.026176 to 0.022488 in OV. In LSCC, the Candidate C mean was 0.037730, compared with primary means of 0.028072 under A and 0.026634 under B. Candidate C remained a sensitivity representation. These comparisons may involve changes in gene eligibility or case support and are descriptive because the relevant sensitivity intervals were unavailable. Supplementary Table S3a clarifies the original schema, S3b compares every applicable cancer-representation mean, and S3c summarizes paired-gene A/B comparisons within each cancer. CLR remained unexecuted because its contrast was undefined.
+Secondary predicted structural annotation comparison
+The frozen annotation universe contained 4,829 S2 genes, 4,779 S1 genes, 1,181 S0 genes and six genes with unresolved annotations. The adjusted S2-minus-S1 difference was 0.004644 under A, with a gene-cluster-robust 95% interval of 0.003269 to 0.006019. Under B, the difference was 0.004697, with an interval of 0.003346 to 0.006048. Both estimates were positive, with intervals excluding zero. The point estimates fell below the prespecified study-defined benchmark of 0.005, and both upper confidence limits exceeded it. The estimated magnitude therefore remained uncertain relative to this benchmark. Supplementary Figure S1 and Supplementary Tables S5 to S7 provide the annotation comparison. The inputs lacked experimentally established isoform-specific peptide evidence.
+Discussion
+Principal findings
+Principal-transcript proportion explained a modest additional share of in-sample residual variation under the specified models. Cancer-level means varied across cohorts and RNA representations. The pooled estimate summarizes those means, with the positive model-based null reference providing context for their magnitude. The secondary structural annotation comparison yielded positive adjusted differences whose magnitude remained uncertain relative to the study-defined benchmark. Together, these analyses quantify conditional associations that motivate further predictive and functional evaluation.
+Why transcript usage adds information beyond gene-level expression
+The reconstructed total G and principal-transcript proportion P describe complementary RNA features. Equal totals can contain different transcript compositions, distinguishing usage from abundance. [13] Alternative coding sequences can change predicted protein features. [14] Peptide-supported neojunctions illustrate translation of selected cancer-associated splice products. [3] Transcript stability, translation efficiency, protein stability and degradation offer plausible links between RNA composition and protein abundance. Dynamic RNA-protein studies demonstrate regulation at several levels in other experimental settings. [15] Protein interactions and complex assembly may also contribute, consistent with models using interaction-partner transcripts. [16] Translation efficiency, protein half-life, proteasomal degradation and isoform-specific interactions were unmeasured here, so these mechanisms remain hypotheses.
+Partial R² measures the proportional reduction in reduced-model residual sum of squares, (RSS_M0 − RSS_M1)/RSS_M0. It describes in-sample explanation relative to residual protein variation. Modest increments are compatible with multiple regulatory layers. Across all ten cohorts, gene-level medians of approximately 0.008 to 0.012 and right-skewed distributions help explain the cancer-level means. The top 1% contributed approximately 10 to 12% of the nonnegative partial-R² sum, and the top 10% contributed about half. Each mean therefore summarizes diverse gene-level contributions.
+Relationship to recent transcript–proteome studies
+Arnaout et al. modeled protein abundance using cognate-gene and interaction-partner transcripts across ten CPTAC cancer types. They pooled tumor and normal profiles, included cancer and disease-status terms, and evaluated cross-validated prediction. [7] Their self-driven/interactor-driven classification and earlier joint-learning work address transcript-based protein prediction. [7, 17] Our within-cancer nested comparison estimates the increment from one within-gene proportion conditional on total RNA, purity and CNV. The analyses use overlapping CPTAC resources to address complementary questions. Our analysis combines an annotation-defined conditional estimand, paired measurement sensitivities and synthesis of cancer-level means with prediction intervals.
+Karakulak et al. examined dominant-transcript switches in melanoma, ovarian cancer and acute myeloid leukemia using graded peptide support and predicted protein and drug-interaction consequences. [8] Their subset with isoform-discriminating peptide support provides more direct evidence for selected translated products than the current gene-level matrices. [8] Dou, Olsen and Zhang reported peptide-to-isoform graph-based quantification across ten CPTAC cohorts in AACR conference Abstract 7687. [18] That work uses overlapping resources to estimate isoform or isoform-group abundance and provides context for future product-level testing.
+Kedan et al. combined full-length long-read mRNA sequencing, protein fractionation and quantitative mass spectrometry in human RPE-1 cells. IsoFrac resolved candidates using molecular-weight-resolved peptide migration profiles. [19] PAQu integrates peptide and transcript information through Bayesian inference, estimates uncertainty and has been applied to schizophrenia brain samples. [20] RNA-informed inference and IsoBayes also address peptide ambiguity. [9, 21] Long-read breast-cancer profiling and isoform-specific BMP1 measurements illustrate complementary measurement strategies. [22, 23] These approaches resolve protein products more specifically than our gene-level outcome. Baldoni et al. address transcript-quantification uncertainty, and Zhang et al.'s real-data benchmark demonstrates data-dependent differences among DTU methods. [6, 24] This quantification uncertainty remains relevant to the processed transcript estimates used here.
+Cancer-specific heterogeneity
+CPTAC resources span diverse disease-specific proteogenomic settings. [25, 26, 27] Supplementary Methods provide the additional cohort-source studies. The biological contributions to between-cohort variation remain unresolved. Experimental reproducibility in tumor proteomics also constrains observed RNA-protein concordance. [28]
+Measurement characteristics and eligible gene sets affect comparisons across cancers. Protein missingness correlated with cancer-level mean partial R² at approximately −0.72 for A (BH q = 0.11) and −0.75 for B (q = 0.08). These exploratory ecological associations coincided with differences in eligibility fractions and principal-transcript proportion distributions. Effective sample sizes, transcript uncertainty and cohort coverage further affect comparability. The ten cohorts fell below the prespecified fifteen-cohort minimum for meta-regression. Between-cohort differences may therefore reflect both variation in gene-specific associations and differences in the eligible genes contributing to each mean. The within-cancer A/B common-gene analysis retains this variation in gene composition across cancers.
+I² expresses inconsistency relative to within-cancer uncertainty, so small standard errors can produce high I² alongside modest absolute differences in means. [29] The pooled confidence interval quantifies uncertainty in the average, and the prediction interval describes cancer-level variation under the random-effects model. [12] Hartung-Knapp inference addresses uncertainty in the pooled mean. [30] Cancer-specific intervals characterize individual cohort estimates. Common-gene, leave-one-cancer-out and OV-exclusion analyses retained pooled confidence intervals above 0.02. Their prediction intervals show the variation relevant to extending that average to individual cancers. The pooled result was stable after cohort exclusion, although estimates varied with RNA representation. RSEM and Candidate C comparisons also involved potential changes in gene eligibility or case support, which affect their comparability.
+Interpretation of predicted structural differences
+Distinct transcript identifiers can encode identical proteins, and different predicted sequences may retain the same annotated features. Dominant-isoform studies and proteoform terminology clarify these distinctions and the evidence needed to assign functional consequences. [31, 32] S2 required a different predicted sequence with a supported annotation difference, and S1 required a different sequence without that feature evidence. Adjusted S2–S1 differences were 0.004644 (95% CI 0.003269 to 0.006019) for A and 0.004697 (0.003346 to 0.006048) for B. Both intervals excluded zero and extended above the study-defined 0.005 benchmark. The point estimates fell below that benchmark, and the intervals remained compatible with larger differences. Both study-defined benchmarks remain specific to this analysis and lack clinical utility validation.
+Pfam differences showed a positive secondary association, and signal-peptide and transmembrane estimates had intervals spanning zero. These annotations describe distinct predicted features. [33, 34, 35] Length and annotation-opportunity adjustment addresses some dependence of the categories on annotation coverage. Missing annotations leave domain loss unresolved. Evidence on residue-aligned truncation and catalytic residues is also unavailable, limiting functional interpretation.
+Implications for cancer proteogenomics
+Transcript usage provides an additional feature for interpreting gene-level RNA-protein relationships in the studied cohorts, with its contribution assessed separately for each cancer. Long-read sequencing and peptide-resolved proteomics could connect transcript composition to translated products. [19, 20] Orthogonal functional assays could then assess activity. Held-out predictive evaluation and outcome-based validation would be needed before diagnostic, prognostic or treatment-response applications.
+Strengths and limitations
+MANE, APPRIS and GENCODE provide the reference annotations used for principal-transcript selection. [10, 11, 36] Project manifests document that selection before protein fitting. Case-level jackknifing respects shared-case dependence across genes, and frozen code and source manifests make the calculations traceable. NumPy and SciPy support the numerical implementation. [37, 38] Recorded processing provenance supports proteomics repository and FAIR reuse principles. [39, 40] CPTAC pan-cancer harmonization and LinkedOmics provide resources for cross-layer investigation. [1, 41] Our manifests identify the input release and freeze used to estimate the conditional RNA-protein association.
+Case-ID matching leaves assay aliquot and tissue-block correspondence unresolved, so spatial sampling differences may affect observed RNA-protein associations. Explicit aliquot mapping and paired sampling would address this uncertainty. Bulk-tissue purity adjustment may also leave residual cell-composition confounding, which single-cell, spatial and matched tissue-level measurements could help resolve. Agreement between the co-primary inverse transformations supports the average finding, while the original measurement scale remains unresolved. Quantification scripts, raw abundance estimates and complete processing metadata would establish that scale. Model-based RNA quantification also carries transcript-allocation uncertainty. [6, 42] Deriving G and P from the same matrix gives them a shared measurement source and shared quantification error. Estimates also depend on the adjustment model. The unresolved WES_purity estimator and protein normalization-label discrepancy further limit interpretation of the supplied covariate and outcome scales.
+Adding one predictor can increase fitted partial R² under a null association. The analytical null reference and archived null-excess summaries place the raw estimates in this context. Null-excess remains a descriptive model-based difference, with its biological interpretation dependent on the reference assumptions. The study-defined 0.02 benchmark and reported confidence intervals apply to raw partial R². Null-excess was summarized descriptively, with its own uncertainty and pooled synthesis left unestimated. Held-out evaluation is needed to quantify predictive gain. The 71-case eligibility gate used the planned partial R² = 0.10, two-sided α = 0.05 and power = 0.80 approximation. The gate provides no per-gene guarantee of 80% power at 0.02. Eligibility selects sufficiently measured, variable genes and defines the population summarized by each cancer mean. Benjamini-Hochberg adjustment supports the archived descriptive gene-level screens. [43]
+Gene-level protein measurements leave the contributions of individual isoforms unresolved. Unique peptides, targeted mass spectrometry and validated peptide-transcript inference could strengthen product-level interpretation. [9, 20] Evidence of protein production and activity would be needed to connect predicted sequence and annotation differences to functional consequences. Independent cohorts with matched transcript and protein measurements are needed to reproduce the primary estimand. The heterogeneous means and prediction intervals support cancer-specific validation across additional cohorts. Such studies would assess product assignment, biological interpretation and generalizability beyond the ten studied cohorts.
+Conclusions
+Principal-transcript proportion was associated with a modest additional share of in-sample residual variation in gene-level protein abundance. The magnitude varied across cancer cohorts and RNA representations. The positive finite-sample null reference provides context for raw partial R², and the secondary predicted structural comparison identifies an association for further investigation. Independent datasets, held-out evaluation and product-resolved measurements are needed to assess generalizability, predictive gain and functional consequences.
+Supplementary information
+Supplementary materials.docx contains Supplementary Methods and Figures S1 to S3 with their legends. Supplementary tables.xlsx contains summary tables, annotation data, data dictionaries and jackknife diagnostics. Supplementary data.xlsx contains the complete original A/B gene-fit records in worksheets S1c and S1d and fit exclusions in S4b. The worksheets retain the Supplementary Table S1 to S8 identifiers. S3a clarifies the sensitivity schema, S3b compares primary and measurement-sensitivity estimates, and S3c summarizes paired-gene A/B comparisons within each cancer. S8 provides full-precision null-reference summaries. Supplementary Methods describe variable definitions, acquisition provenance and jackknife diagnostics. Frozen results are publicly archived as v1.0.0. Revised reporting files and diagnostics are supplied with the manuscript and await a future public archive update.
+Acknowledgements
+None.
+Author contributions
+Yu Zhang contributed to conceptualization, methodology, software, data curation, formal analysis, visualization, and writing of the original draft. Ying Chen contributed to data curation, investigation, validation, and manuscript review and editing. Yue Liu contributed to data curation, validation, visualization, and manuscript review and editing. Da Lin contributed to conceptualization, supervision, project administration, and manuscript review and editing. All authors approved the final manuscript and agreed to its publication.
+Funding
+This research received no specific funding.
+Data availability
+This secondary analysis used publicly distributed processed CPTAC matrices from LinkedOmicsKB Release 1 and the May 2023 data_freeze_v1.2_reorganized S3 objects. GENCODE v34 and Ensembl release 100 supplied the frozen annotation resources. Frozen derived results, complete gene-fit archives, annotation and sensitivity outputs, figure and table source data, and acquisition manifests are available at https://github.com/seefreewind/cptac-transcript-usage-protein-abundance and archived in Zenodo at https://doi.org/10.5281/zenodo.24279929 (version v1.0.0). Original source URLs, cohort mapping and checksums are provided in dataset_manifest.csv and the acquisition and annotation manifests. The original bulk matrices are accessible through the recorded upstream URLs.
+Code availability
+Analysis, acquisition, annotation-audit and figure-export code are publicly available at https://github.com/seefreewind/cptac-transcript-usage-protein-abundance. Version v1.0.0 is archived in Zenodo at https://doi.org/10.5281/zenodo.24279929. Software environments, protocols, input provenance and payload checksums accompany the code. Project-authored code is distributed under the MIT License. Original project-derived numerical results and figure/table source data are distributed under CC BY 4.0. Reused third-party resources retain their upstream terms.
+Ethics approval and consent to participate
+This study was determined to be exempt from ethical review by the Ethics Committee of The Second Affiliated Hospital of Wenzhou Medical University.
+Consent for publication
+Not applicable. The study used publicly available de-identified secondary data and included no identifiable individual information.
+Competing interests
+The authors declare that they have no competing interests.
+References
+1. Li Y, Dou Y, Da Veiga Leprevost F, et al. Proteogenomic data and resources for pan-cancer analysis. Cancer Cell. 2023;41(8):1397-1406. https://doi.org/10.1016/j.ccell.2023.06.009
+2. Vitting-Seerup K, Sandelin A. The Landscape of Isoform Switches in Human Cancers. Molecular Cancer Research. 2017;15(9):1206-1220. https://doi.org/10.1158/1541-7786.mcr-16-0459
+3. Kahles A, Lehmann KV, Toussaint NC, et al. Comprehensive Analysis of Alternative Splicing Across Tumors from 8,705 Patients. Cancer Cell. 2018;34(2):211-224.e6. https://doi.org/10.1016/j.ccell.2018.07.001
+4. Vitting-Seerup K, Sandelin A. IsoformSwitchAnalyzeR: analysis of changes in genome-wide patterns of alternative splicing and its functional consequences. Bioinformatics. 2019;35(21):4469-4471. https://doi.org/10.1093/bioinformatics/btz247
+5. Gilis J, Vitting-Seerup K, Van den Berge K, Clement L. satuRn: Scalable analysis of differential transcript usage for bulk and single-cell RNA-sequencing applications [version 2; revised 8 August 2022]. F1000Research. 2021;10:374. https://doi.org/10.12688/f1000research.51749.2
+6. Baldoni PL, Chen L, Li M, Chen Y, Smyth GK. Dividing out quantification uncertainty enables assessment of differential transcript usage with limma and edgeR. Nucleic Acids Research. 2025;53(22):gkaf1305. https://doi.org/10.1093/nar/gkaf1305
+7. Arnaout L, Helms V, Papazian A. Relating transcriptomics to protein abundance reveals self‐driven versus interactor‐driven proteins. Protein Science. 2026;35(10):e70806. https://doi.org/10.1002/pro.70806
+8. Karakulak T, Tumor Profiler Consortium, Moch H, von Mering C, Kahraman A. Switches in alternatively spliced isoforms impact protein and drug interactions in melanoma, ovarian cancer, and acute myeloid leukemia. British Journal of Cancer. 2026. https://doi.org/10.1038/s41416-026-03638-0
+9. Carlyle BC, Kitchen RR, Zhang J, et al. Isoform-Level Interpretation of High-Throughput Proteomics Data Enabled by Deep Integration with RNA-seq. Journal of Proteome Research. 2018;17(10):3431-3444. https://doi.org/10.1021/acs.jproteome.8b00310
+10. Morales J, Pujar S, Loveland JE, et al. A joint NCBI and EMBL-EBI transcript set for clinical genomics and research. Nature. 2022;604(7905):310-315. https://doi.org/10.1038/s41586-022-04558-8
+11. Rodriguez JM, Pozo F, Cerdán-Vélez D, Di Domenico T, Vázquez J, Tress ML. APPRIS: selecting functionally important isoforms. Nucleic Acids Research. 2022;50(D1):D54-D59. https://doi.org/10.1093/nar/gkab1058
+12. Riley RD, Higgins JPT, Deeks JJ. Interpretation of random effects meta-analyses. BMJ. 2011;342:d549. https://doi.org/10.1136/bmj.d549
+13. Dolgalev G, Poverennaya E. Quantitative Analysis of Isoform Switching in Cancer. International Journal of Molecular Sciences. 2023;24(12):10065. https://doi.org/10.3390/ijms241210065
+14. Climente-González H, Porta-Pardo E, Godzik A, Eyras E. The Functional Impact of Alternative Splicing in Cancer. Cell Reports. 2017;20(9):2215-2226. https://doi.org/10.1016/j.celrep.2017.08.012
+15. Jovanovic M, Rooney MS, Mertins P, et al. Dynamic profiling of the protein life cycle in response to pathogens. Science. 2015;347(6226):1259038. https://doi.org/10.1126/science.1259038
+16. Srivastava H, Lippincott MJ, Currie J, Canfield R, Lam MPY, Lau E. Protein prediction models support widespread post-transcriptional regulation of protein abundance by interacting partners. PLOS Computational Biology. 2022;18(11):e1010702. https://doi.org/10.1371/journal.pcbi.1010702
+17. Li H, Siddiqui O, Zhang H, Guan Y. Joint learning improves protein abundance prediction in cancers. BMC Biology. 2019;17(1):107. https://doi.org/10.1186/s12915-019-0730-9
+18. Dou Y, Olsen L, Zhang B. Abstract 7687: Pan-cancer characterization of protein isoforms uncovers driving alternative splicing events at protein level [conference abstract]. Cancer Research. 2026;86(7_Supplement):7687. https://doi.org/10.1158/1538-7445.AM2026-7687
+19. Kedan A, Zauber H, Wang MR, et al. An integrated landscape of mRNA and protein isoforms. Cell Reports. 2026;45(9):117898. https://doi.org/10.1016/j.celrep.2026.117898
+20. Testa L, Klei L, Rengle A, et al. Estimating protein isoform abundances with PAQu. Proceedings of the National Academy of Sciences. 2026;123(38):e2614319123. https://doi.org/10.1073/pnas.2614319123
+21. Bollon J, Shortreed MR, Jeffery E, et al. IsoBayes: a Bayesian approach for single-isoform proteomics inference. Bioinformatics. 2025;41(8):btaf450. https://doi.org/10.1093/bioinformatics/btaf450
+22. Veiga DFT, Nesta A, Zhao Y, et al. A comprehensive long-read isoform analysis platform and sequencing resource for breast cancer. Science Advances. 2022;8(3):eabg6711. https://doi.org/10.1126/sciadv.abg6711
+23. Donovan MKR, Huang Y, Blume JE, et al. Functionally distinct BMP1 isoforms show an opposite pattern of abundance in plasma from non-small cell lung cancer subjects and controls. PLOS ONE. 2023;18(3):e0282821. https://doi.org/10.1371/journal.pone.0282821
+24. Zhang C, Liu J, Zhao Q, et al. A Real‐Data‐Driven Framework for Evaluating Differential Transcript Usage Methods Across Long‐Read Bulk, Single‐Cell, and Spatial Transcriptomics. Advanced Science. 2026;e77756. https://doi.org/10.1002/advs.77756
+25. Clark DJ, Dhanasekaran SM, Petralia F, et al. Integrated Proteogenomic Characterization of Clear Cell Renal Cell Carcinoma. Cell. 2019;179(4):964-983.e31. https://doi.org/10.1016/j.cell.2019.10.007
+26. Dou Y, Kawaler EA, Cui Zhou D, et al. Proteogenomic Characterization of Endometrial Carcinoma. Cell. 2020;180(4):729-748.e26. https://doi.org/10.1016/j.cell.2020.01.026
+27. Wang LB, Karpova A, Gritsenko MA, et al. Proteogenomic and metabolomic characterization of human glioblastoma. Cancer Cell. 2021;39(4):509-528.e20. https://doi.org/10.1016/j.ccell.2021.01.006
+28. Upadhya SR, Ryan CJ. Experimental reproducibility limits the correlation between mRNA and protein abundances in tumor proteomic profiles. Cell Reports Methods. 2022;2(9):100288. https://doi.org/10.1016/j.crmeth.2022.100288
+29. Higgins JPT, Thompson SG, Deeks JJ, Altman DG. Measuring inconsistency in meta-analyses. BMJ. 2003;327(7414):557-560. https://doi.org/10.1136/bmj.327.7414.557
+30. Hartung J, Knapp G. On tests of the overall treatment effect in meta‐analysis with normally distributed responses. Statistics in Medicine. 2001;20(12):1771-1782. https://doi.org/10.1002/sim.791
+31. Ezkurdia I, Rodriguez JM, Carrillo-de Santa Pau E, Vázquez J, Valencia A, Tress ML. Most Highly Expressed Protein-Coding Genes Have a Single Dominant Isoform. Journal of Proteome Research. 2015;14(4):1880-1887. https://doi.org/10.1021/pr501286b
+32. Smith LM, Kelleher NL, The Consortium for Top Down Proteomics. Proteoform: a single term describing protein complexity. Nature Methods. 2013;10(3):186-187. https://doi.org/10.1038/nmeth.2369
+33. El-Gebali S, Mistry J, Bateman A, et al. The Pfam protein families database in 2019. Nucleic Acids Research. 2019;47(D1):D427-D432. https://doi.org/10.1093/nar/gky995
+34. Petersen TN, Brunak S, von Heijne G, Nielsen H. SignalP 4.0: discriminating signal peptides from transmembrane regions. Nature Methods. 2011;8(10):785-786. https://doi.org/10.1038/nmeth.1701
+35. Krogh A, Larsson B, von Heijne G, Sonnhammer ELL. Predicting transmembrane protein topology with a hidden Markov model: application to complete genomes. Journal of Molecular Biology. 2001;305(3):567-580. https://doi.org/10.1006/jmbi.2000.4315
+36. Frankish A, Diekhans M, Jungreis I, et al. GENCODE 2021. Nucleic Acids Research. 2021;49(D1):D916-D923. https://doi.org/10.1093/nar/gkaa1087
+37. Harris CR, Millman KJ, van der Walt SJ, et al. Array programming with NumPy. Nature. 2020;585(7825):357-362. https://doi.org/10.1038/s41586-020-2649-2
+38. Virtanen P, Gommers R, Oliphant TE, et al. SciPy 1.0: fundamental algorithms for scientific computing in Python. Nature Methods. 2020;17(3):261-272. https://doi.org/10.1038/s41592-019-0686-2
+39. Perez-Riverol Y, Bai J, Bandla C, et al. The PRIDE database resources in 2022: a hub for mass spectrometry-based proteomics evidences. Nucleic Acids Research. 2022;50(D1):D543-D552. https://doi.org/10.1093/nar/gkab1038
+40. Wilkinson MD, Dumontier M, Aalbersberg IJ, et al. The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data. 2016;3(1):160018. https://doi.org/10.1038/sdata.2016.18
+41. Vasaikar SV, Straub P, Wang J, Zhang B. LinkedOmics: analyzing multi-omics data within and across 32 cancer types. Nucleic Acids Research. 2018;46(D1):D956-D963. https://doi.org/10.1093/nar/gkx1090
+42. Li B, Dewey CN. RSEM: accurate transcript quantification from RNA-Seq data with or without a reference genome. BMC Bioinformatics. 2011;12(1):323. https://doi.org/10.1186/1471-2105-12-323
+43. Benjamini Y, Hochberg Y. Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. Journal of the Royal Statistical Society Series B: Statistical Methodology. 1995;57(1):289-300. https://doi.org/10.1111/j.2517-6161.1995.tb02031.x

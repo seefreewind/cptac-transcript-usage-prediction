@@ -1,0 +1,16 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "executable": "/opt/homebrew/opt/python@3.11/bin/python3.11",
+  "platform": "macOS-26.4-arm64-arm-64bit",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "threads": 1,
+  "inherited_numerical_helpers": {
+    "phase1a/code/models.py": "af6def86dd56be00a302ffb29ac8a8361d9e5b050b1dbd475ed6f3475aa042cc",
+    "Journal_of_Proteomics_Revision/Phase1A/code/numerics.py": "8a7c747dc66d0d0552ed54d24914fd83008e0c1dca7e0b795b438ae4347f64a9"
+  },
+  "P_residual_variance_definition": "P residual RSS after M0 projection divided by actual complete-case n",
+  "P_distribution_support": "gene-specific full-data complete cases",
+  "protein_missingness_denominator": "all matched cancer case IDs before covariate complete-case filtering",
+  "protein_expression_level": "median observed value in source protein matrix; original measurement normalization remains unresolved"
+}

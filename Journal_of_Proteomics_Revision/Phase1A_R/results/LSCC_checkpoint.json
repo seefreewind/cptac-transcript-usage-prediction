@@ -1,0 +1,15 @@
+{
+  "fingerprint": "20a2110363d95066217f18f2a27f3b899e7353601884410f5e01d7342cec4d55",
+  "payload_hashes": {
+    "results/LSCC_genes.tsv.gz": "19878c34443e38ef69e78aad7d9c4dc2df5bc3a9050f0df32215c81d62c8c366",
+    "results/LSCC_estimates.tsv.gz": "45e9a34886f3b7e4fc0a089808c80efc403023df47feee5d17e522831fbb3313",
+    "results/LSCC_diagnostics.tsv.gz": "e967d45c321eba9b5b092471b5ba608f96fce3ccb962a40c34d2a557dedd3ee6",
+    "results/LSCC_excluded_audit.tsv.gz": "149eeaa34b552011dc8004a10732f4cad39907bd9bb7029c33f9275edcf7e7e5",
+    "results/LSCC_validation.tsv.gz": "2e55f984faf95c5fb51e5b6493950a2b97beea9ce434c6eeddb39c36a713b0ac",
+    "results/LSCC_case_support.tsv.gz": "f83cb4944afaac730c35e83e13e5f3af7b7f84360be7c47d246ffc6aa0efc59d",
+    "results/LSCC_failures.tsv.gz": "e17fc56255c1b4d89b3046df4d0b16afdb8071c572bd17ac4d090f10e0fdb35e",
+    "results/LSCC_concentration.tsv.gz": "fc7c2a6388f89ffef885a3a455aab5c140ae2dd6217f01f233a3a81b4f13ac02",
+    "results/LSCC_replicates.npz": "6981e87907f6f9eecf1817a2fa3168b101348fefe4dda2ee25aac66604782211"
+  },
+  "case_count": 108
+}

@@ -1,0 +1,18 @@
+{
+  "version":"Phase2A-CV-v1",
+  "primary":"gene-repeat ratio of summed paired SSE improvement to summed fold-training-mean baseline SSE; equal genes, repeats, cancers",
+  "historical_protocol_conflict":"Retain Phase0 deltaR2_pred as primary; new suggested train-variance standardized loss difference is secondary",
+  "models":["intercept+log2G+WES_purity+CNV","M0+principal_proportion"],
+  "candidate_count":10795,"historical_S_count":3116,
+  "S_label":"POST_HOC_HISTORICAL_SET_PREDICTIVE_SENSITIVITY",
+  "folds":5,"repeats":10,"seed_sequence":[20261128,"cancer_index","repeat_index"],
+  "train_n_min":50,"scaling":"training-only population SD ddof0","train_outcome_variance":"ddof0",
+  "failure_strategy":"paired-only; no fallback deployment policy",
+  "common_support":"retrain on complete-case A-intersection-B support; score only jointly eligible A/B folds",
+  "fixed_S":"3116 denominator only if all 3116 gene-repeat metrics defined; otherwise NA plus separately labelled available-member descriptive summary",
+  "numerical_kernel":"Phase1B0_R version2 geometry with raw-scale guards and training-prediction verification",
+  "uncertainty":"split sensitivity ranges only; no population confidence intervals or independent-fold tests",
+  "compute_budget_seconds":14400,"threads":1,"method_search":false,
+  "empirical_null_branch":"PARKED_FOR_RESOURCE_AND_SCOPE",
+  "full_target_empirical_null_calibration":"NOT_ESTABLISHED"
+}

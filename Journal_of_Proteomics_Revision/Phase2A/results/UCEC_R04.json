@@ -1,0 +1,18 @@
+{
+  "cancer": "UCEC",
+  "repeat": 4,
+  "candidate_genes": 10795,
+  "fingerprint": "b9a08abf94cb84c3c7ae11d2f7d4fd3803c51b28dbf6f1081af843ac43ce77f9",
+  "input_matrix_sha256": "317af694883659732bd000fe62e93ac66bd78586152dd09b72e99ecf052f323b",
+  "fold_sha256": "b418805549ee1d188e217d152e0ed41cd28e6388bfa32206423ff68fe90d5cde",
+  "seconds": 21.612362583000504,
+  "fit_seconds": 15.734329999999318,
+  "peak_rss_bytes": 659488768,
+  "changed_common_genes": 144,
+  "outputs": {
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/predictions/UCEC_R04.npz": "8399f75a8664991dc923bf4f3ece96a7d237e7f88ab0bdaed58ecda81ac2f21a",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R04_eligibility.tsv.gz": "8cc82970429d70c4a09dcb9c3da356b479c2f1dd533f53a289bb207c69601ac3",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R04_genes.tsv.gz": "73f040c7698f419485995b50156f813a4e731201d0b488419d62782477f884c1",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/UCEC_R04_failures.tsv.gz": "90d23a425c96e4f2c9e1ff826bcc954427c57a93bb7b246f068654ae9d86dea7"
+  }
+}

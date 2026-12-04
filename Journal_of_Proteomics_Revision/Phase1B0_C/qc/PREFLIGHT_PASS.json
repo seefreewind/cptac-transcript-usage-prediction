@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "checks": 31,
+  "kernel_checks": 273,
+  "seconds": 63.51562976837158,
+  "fingerprint": "30dd8230089b19f4e1e91f0bff5e63ec27b85b9c78fdb73363ef70fba3859951",
+  "no_interim_rejection_rates": true
+}

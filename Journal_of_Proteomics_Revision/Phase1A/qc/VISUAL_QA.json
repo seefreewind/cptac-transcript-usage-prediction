@@ -1,0 +1,17 @@
+{
+  "figures": [
+    "Figure_A",
+    "Figure_B",
+    "Figure_C",
+    "Figure_D",
+    "Figure_E",
+    "Figure_F"
+  ],
+  "inspection": "contact sheet plus full-size Figure B; no clipped legend or mislabeled CI/PI observed after B-axis padding fix",
+  "status": "PASS_INTERNAL_REVIEW",
+  "formats": [
+    "PNG",
+    "SVG"
+  ],
+  "PDF_created": false
+}

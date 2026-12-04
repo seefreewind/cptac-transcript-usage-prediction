@@ -1,0 +1,11 @@
+{
+  "source_sha256": {
+    "report.py": "e7e2eda6c5e0d7aaee3bdf5d0a45e6999e11a16090a34fee0a984860978dd065",
+    "finalize.py": "b05dbefe143140f610f35748ff244f8a59d0051e090571d89cf18367d32c6343"
+  },
+  "frozen_at_UTC": "2026-11-28T10:38:45.602182+00:00",
+  "formal_run_still_running": true,
+  "completed_paired_outer_at_freeze": 20000,
+  "interim_rejection_rates_not_inspected": true,
+  "frozen_gates_unchanged": true
+}

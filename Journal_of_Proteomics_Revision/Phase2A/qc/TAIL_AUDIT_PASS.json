@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "fold_checks": 1933,
+  "criterion": "Two most negative native gene-repeat deltas per combination; no exclusion or refit replacement"
+}

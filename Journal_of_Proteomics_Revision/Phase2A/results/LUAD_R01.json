@@ -1,0 +1,18 @@
+{
+  "cancer": "LUAD",
+  "repeat": 1,
+  "candidate_genes": 10795,
+  "fingerprint": "b9a08abf94cb84c3c7ae11d2f7d4fd3803c51b28dbf6f1081af843ac43ce77f9",
+  "input_matrix_sha256": "01bf5717107871eb2b29ccf8813373c76aafc74edc8a1c0141cddd9e8443bf50",
+  "fold_sha256": "8bf366a3dd5f353d413fc084d56e9903b2564247334b5e431bb655adffa53c75",
+  "seconds": 21.730446749999828,
+  "fit_seconds": 15.361018292001972,
+  "peak_rss_bytes": 659488768,
+  "changed_common_genes": 151,
+  "outputs": {
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/predictions/LUAD_R01.npz": "fb5c72a0461cadfbf05ac229157f4fa86e021a0097a2fba969a3bf78cf722ca5",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R01_eligibility.tsv.gz": "9018aa452f22e0e8eb96e52fc47fef6f1351e7fd8157021023e6f95c1ee3f752",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R01_genes.tsv.gz": "b6ff9cfef139d4d9992bf1c21839cdd8e57730e4e3a813a0de95d1ca62a9cfa0",
+    "/Volumes/\u786c\u76d82/\u764c\u75c7\u4e2d\u7684\u8f6c\u5f55\u672c\u6539\u53d8\u662f\u5426\u6bd4\u57fa\u56e0\u8868\u8fbe\u6539\u53d8\u66f4\u80fd\u89e3\u91ca\u86cb\u767d\u529f\u80fd\u4e22\u5931\uff1f/Journal_of_Proteomics_Revision/Phase2A/results/LUAD_R01_failures.tsv.gz": "6d28a7a0ec92528bdfd88b642e370a0bfff6a8be95c4029fb291a61483fdafdb"
+  }
+}
